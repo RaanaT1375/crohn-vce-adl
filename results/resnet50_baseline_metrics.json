@@ -1,0 +1,25 @@
+{
+  "model": "resnet50_baseline",
+  "accuracy": 0.8592,
+  "balanced_accuracy": 0.7406,
+  "macro_f1": 0.7526,
+  "weighted_f1": 0.8561,
+  "per_class_f1": {
+    "Normal": 0.9486,
+    "Erythema": 0.6364,
+    "Oedema": 0.7333,
+    "Aphthoid Ulcer": 0.7708,
+    "Ulcer 3-10 mm": 0.6184,
+    "Ulcer >10 mm": 0.7852,
+    "Stenosis": 0.7755
+  },
+  "per_class_recall": {
+    "Normal": 0.969,
+    "Erythema": 0.6667,
+    "Oedema": 0.6111,
+    "Aphthoid Ulcer": 0.7255,
+    "Ulcer 3-10 mm": 0.5949,
+    "Ulcer >10 mm": 0.791,
+    "Stenosis": 0.8261
+  }
+}
