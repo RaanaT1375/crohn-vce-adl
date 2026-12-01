@@ -1,0 +1,10 @@
+torch
+torchvision
+timm
+pandas
+numpy
+pillow
+scikit-learn
+matplotlib
+seaborn
+requests
