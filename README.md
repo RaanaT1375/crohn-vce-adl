@@ -34,8 +34,8 @@ crohn-vce-adl/
 
 | Model | Accuracy | Balanced Acc | Macro-F1 | Weighted-F1 |
 | :--- | :---: | :---: | :---: | :---: |
-| ResNet-50 (Exp A — Unweighted CE) | 0.8592 | 0.7406 | 0.7526 | 0.8561 |
-| **ResNet-50 (Exp C — Sqrt Weights + Dropout 0.2)** | **0.8606** | **0.7548** | **0.7640** | **0.8582** |
+| ResNet-50 (Exp A — selected on validation) | 0.8592 | 0.7406 | 0.7526 | 0.8561 |
+| ResNet-50 (Exp C — Sqrt Weights + Dropout 0.2) | 0.8606 | 0.7548 | 0.7640 | 0.8582 |
 | ViT / DINOv2 *(in progress)* | — | — | — | — |
 | SimCLR + Fine-tuning *(in progress)* | — | — | — | — |
 
