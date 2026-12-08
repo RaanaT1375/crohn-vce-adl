@@ -1,0 +1,135 @@
+{
+  "mode": "full",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "test_macro_f1_mean_std": {
+    "A_frozen": [
+      0.6062,
+      0.0193
+    ],
+    "B_finetune": [
+      0.8024,
+      0.0238
+    ]
+  },
+  "paired_B_minus_A_macro_f1": {
+    "42": 0.2019,
+    "43": 0.1648,
+    "44": 0.2431,
+    "45": 0.1777,
+    "46": 0.1939
+  },
+  "macro_f1_95ci": {
+    "A_frozen": {
+      "macro_f1_mean": 0.6062,
+      "seed_ci_low": 0.5822,
+      "seed_ci_high": 0.6302,
+      "boot_ci_low": 0.5174,
+      "boot_ci_high": 0.6563
+    },
+    "B_finetune": {
+      "macro_f1_mean": 0.8024,
+      "seed_ci_low": 0.7729,
+      "seed_ci_high": 0.832,
+      "boot_ci_low": 0.7291,
+      "boot_ci_high": 0.8402
+    },
+    "B \u2212 A": {
+      "macro_f1_mean": 0.1963,
+      "seed_ci_low": 0.1592,
+      "seed_ci_high": 0.2333,
+      "boot_ci_low": 0.1518,
+      "boot_ci_high": 0.2565
+    }
+  },
+  "paired_t_test_B_minus_A": {
+    "t": 14.706,
+    "p": 0.00012441298966105733
+  },
+  "bootstrap_share_B_minus_A_le_0": 0.0,
+  "linear_probe": {
+    "macro_f1": 0.6287,
+    "balanced_accuracy": 0.633,
+    "accuracy": 0.7644,
+    "C": 0.01
+  },
+  "calibration_mean": {
+    "A_frozen": {
+      "ece": 0.0612,
+      "ece_ts": 0.0441,
+      "nll": 0.7477,
+      "nll_ts": 0.742,
+      "temperature": 0.8933
+    },
+    "B_finetune": {
+      "ece": 0.0862,
+      "ece_ts": 0.0332,
+      "nll": 0.6379,
+      "nll_ts": 0.3558,
+      "temperature": 2.4941
+    }
+  },
+  "selective_prediction_mean": [
+    {
+      "experiment": "A_frozen",
+      "score": "1 - MSP",
+      "test_coverage": 0.8115,
+      "risk_all": 0.2552,
+      "risk_retained": 0.1702,
+      "macro_f1_retained": 0.6555,
+      "AURC": 0.0856
+    },
+    {
+      "experiment": "A_frozen",
+      "score": "MC entropy",
+      "test_coverage": 0.8066,
+      "risk_all": 0.2517,
+      "risk_retained": 0.1759,
+      "macro_f1_retained": 0.6383,
+      "AURC": 0.0902
+    },
+    {
+      "experiment": "B_finetune",
+      "score": "1 - MSP",
+      "test_coverage": 0.7989,
+      "risk_all": 0.1106,
+      "risk_retained": 0.0406,
+      "macro_f1_retained": 0.8959,
+      "AURC": 0.0214
+    },
+    {
+      "experiment": "B_finetune",
+      "score": "MC entropy",
+      "test_coverage": 0.7963,
+      "risk_all": 0.1118,
+      "risk_retained": 0.0389,
+      "macro_f1_retained": 0.8977,
+      "AURC": 0.0214
+    }
+  ],
+  "retention_by_class_mean": {
+    "A_frozen": {
+      "Normal": 0.914,
+      "Erythema": 0.562,
+      "Oedema": 0.739,
+      "Aphthoid Ulcer": 0.698,
+      "Ulcer 3-10 mm": 0.466,
+      "Ulcer >10 mm": 0.678,
+      "Stenosis": 0.965
+    },
+    "B_finetune": {
+      "Normal": 0.912,
+      "Erythema": 0.381,
+      "Oedema": 0.694,
+      "Aphthoid Ulcer": 0.545,
+      "Ulcer 3-10 mm": 0.567,
+      "Ulcer >10 mm": 0.752,
+      "Stenosis": 0.696
+    }
+  }
+}

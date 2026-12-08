@@ -1,0 +1,100 @@
+{
+  "model": "dinov2_vits14_A_frozen_seed43",
+  "selected_epoch": 19,
+  "accuracy": 0.75,
+  "balanced_accuracy": 0.5903,
+  "macro_f1": 0.6008,
+  "weighted_f1": 0.743,
+  "macro_precision": 0.6419,
+  "macro_recall": 0.5903,
+  "nll": 0.7306,
+  "brier": 0.3462,
+  "ece": 0.0505,
+  "per_class_f1": {
+    "Normal": 0.8778,
+    "Erythema": 0.3226,
+    "Oedema": 0.678,
+    "Aphthoid Ulcer": 0.4793,
+    "Ulcer 3-10 mm": 0.3662,
+    "Ulcer >10 mm": 0.6977,
+    "Stenosis": 0.7843
+  },
+  "per_class_recall": {
+    "Normal": 0.8998,
+    "Erythema": 0.2381,
+    "Oedema": 0.5556,
+    "Aphthoid Ulcer": 0.5686,
+    "Ulcer 3-10 mm": 0.3291,
+    "Ulcer >10 mm": 0.6716,
+    "Stenosis": 0.8696
+  },
+  "confusion_matrix": [
+    [
+      377,
+      2,
+      0,
+      24,
+      11,
+      5,
+      0
+    ],
+    [
+      8,
+      5,
+      0,
+      2,
+      6,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      20,
+      1,
+      5,
+      5,
+      1
+    ],
+    [
+      17,
+      0,
+      0,
+      29,
+      3,
+      1,
+      1
+    ],
+    [
+      28,
+      2,
+      3,
+      12,
+      26,
+      5,
+      3
+    ],
+    [
+      5,
+      1,
+      0,
+      2,
+      11,
+      45,
+      3
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      20
+    ]
+  ],
+  "temperature": 0.8878,
+  "nll_ts": 0.7255,
+  "brier_ts": 0.3431,
+  "ece_ts": 0.0396
+}
