@@ -1,0 +1,28 @@
+{
+  "Exp A": {
+    "temperature": 1.3088,
+    "raw": {
+      "ece": 0.0639,
+      "nll": 0.5123,
+      "brier": 0.21
+    },
+    "temperature_scaled": {
+      "ece": 0.0477,
+      "nll": 0.4634,
+      "brier": 0.2038
+    }
+  },
+  "Exp C": {
+    "temperature": 1.1925,
+    "raw": {
+      "ece": 0.0541,
+      "nll": 0.5316,
+      "brier": 0.2188
+    },
+    "temperature_scaled": {
+      "ece": 0.0269,
+      "nll": 0.5014,
+      "brier": 0.2161
+    }
+  }
+}

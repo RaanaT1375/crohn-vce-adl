@@ -1,0 +1,6 @@
+Model,Score,Coverage,Error (all frames),Error (kept frames),Macro-F1 (all),Macro-F1 (kept)
+ResNet-50 Exp C,MC entropy,0.8,0.1351,0.06830000000000003,0.757,0.8668
+DINOv2 frozen,1 - MSP,0.8115,0.2552,0.1702,0.60614,0.6555
+DINOv2 frozen,MC entropy,0.8066,0.2517,0.1759,0.60614,0.6383
+DINOv2 fine-tuned,1 - MSP,0.7989,0.1106,0.0406,0.80244,0.8959
+DINOv2 fine-tuned,MC entropy,0.7963,0.1118,0.0389,0.80244,0.8977

@@ -1,0 +1,30 @@
+{
+  "config": {
+    "n_pretrain_images": 20000,
+    "pretrain_img_size": 160,
+    "pretrain_batch_size": 64,
+    "pretrain_epochs": 30,
+    "pretrain_lr": 0.0003,
+    "pretrain_weight_decay": 0.0001,
+    "temperature": 0.1,
+    "proj_dim": 128,
+    "img_size": 224,
+    "batch_size": 32,
+    "num_workers": 2,
+    "ft_epochs": 15,
+    "ft_lr": 0.0001,
+    "ft_weight_decay": 0.0001,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "split_csv": "data/splits/crohn_splits.csv"
+  },
+  "smoke_test": false,
+  "torch": "2.11.0+cu130",
+  "device": "cuda",
+  "kvasir_images": 47238
+}

@@ -1,0 +1,23 @@
+{
+  "consecutive_same_label": 0.8483,
+  "consecutive_same_label_chance": 0.4023,
+  "consecutive_same_fold": 0.188,
+  "consecutive_same_fold_chance": 0.2,
+  "sim_threshold": 0.95,
+  "val": {
+    "same_label_train_within_2_frames": 0.8996,
+    "median_nn_similarity": 0.7985,
+    "median_random_pair_similarity": 0.1091,
+    "near_duplicates": 16,
+    "near_duplicate_fraction": 0.023,
+    "near_duplicates_same_label": 0.5625
+  },
+  "test": {
+    "same_label_train_within_2_frames": 0.9167,
+    "median_nn_similarity": 0.8051,
+    "median_random_pair_similarity": 0.1058,
+    "near_duplicates": 14,
+    "near_duplicate_fraction": 0.0201,
+    "near_duplicates_same_label": 0.7857
+  }
+}
