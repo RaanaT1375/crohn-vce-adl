@@ -1,0 +1,3485 @@
+Frame name,Label,Fold,label_idx,label_name,split
+00001.jpg,N,2,0,Normal,train
+00002.jpg,N,4,0,Normal,val
+00003.jpg,N,1,0,Normal,train
+00004.jpg,N,4,0,Normal,val
+00005.jpg,N,3,0,Normal,train
+00006.jpg,N,3,0,Normal,train
+00007.jpg,N,4,0,Normal,val
+00008.jpg,N,5,0,Normal,test
+00009.jpg,N,2,0,Normal,train
+00010.jpg,N,3,0,Normal,train
+00011.jpg,N,4,0,Normal,val
+00012.jpg,N,4,0,Normal,val
+00013.jpg,N,4,0,Normal,val
+00014.jpg,N,4,0,Normal,val
+00015.jpg,N,4,0,Normal,val
+00016.jpg,N,2,0,Normal,train
+00017.jpg,N,2,0,Normal,train
+00018.jpg,N,5,0,Normal,test
+00019.jpg,N,1,0,Normal,train
+00020.jpg,N,1,0,Normal,train
+00021.jpg,U>10,4,5,Ulcer >10 mm,val
+00022.jpg,U>10,5,5,Ulcer >10 mm,test
+00023.jpg,U>10,2,5,Ulcer >10 mm,train
+00024.jpg,U>10,1,5,Ulcer >10 mm,train
+00025.jpg,U>10,2,5,Ulcer >10 mm,train
+00026.jpg,U>10,5,5,Ulcer >10 mm,test
+00027.jpg,U>10,4,5,Ulcer >10 mm,val
+00028.jpg,U>10,4,5,Ulcer >10 mm,val
+00029.jpg,U>10,4,5,Ulcer >10 mm,val
+00030.jpg,U>10,5,5,Ulcer >10 mm,test
+00031.jpg,U>10,2,5,Ulcer >10 mm,train
+00032.jpg,U>10,5,5,Ulcer >10 mm,test
+00033.jpg,U>10,2,5,Ulcer >10 mm,train
+00034.jpg,U>10,5,5,Ulcer >10 mm,test
+00035.jpg,U>10,3,5,Ulcer >10 mm,train
+00036.jpg,U>10,5,5,Ulcer >10 mm,test
+00037.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00038.jpg,E,2,1,Erythema,train
+00039.jpg,N,4,0,Normal,val
+00040.jpg,N,3,0,Normal,train
+00041.jpg,AU,4,3,Aphthoid Ulcer,val
+00043.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00044.jpg,AU,4,3,Aphthoid Ulcer,val
+00045.jpg,AU,5,3,Aphthoid Ulcer,test
+00046.jpg,AU,3,3,Aphthoid Ulcer,train
+00047.jpg,AU,2,3,Aphthoid Ulcer,train
+00048.jpg,AU,4,3,Aphthoid Ulcer,val
+00049.jpg,AU,5,3,Aphthoid Ulcer,test
+00050.jpg,AU,3,3,Aphthoid Ulcer,train
+00051.jpg,AU,5,3,Aphthoid Ulcer,test
+00052.jpg,N,2,0,Normal,train
+00053.jpg,N,1,0,Normal,train
+00054.jpg,N,2,0,Normal,train
+00055.jpg,N,3,0,Normal,train
+00056.jpg,N,5,0,Normal,test
+00057.jpg,N,2,0,Normal,train
+00058.jpg,N,4,0,Normal,val
+00059.jpg,N,5,0,Normal,test
+00060.jpg,N,1,0,Normal,train
+00061.jpg,N,5,0,Normal,test
+00062.jpg,N,3,0,Normal,train
+00063.jpg,N,1,0,Normal,train
+00064.jpg,N,2,0,Normal,train
+00065.jpg,N,3,0,Normal,train
+00066.jpg,N,5,0,Normal,test
+00067.jpg,N,4,0,Normal,val
+00068.jpg,N,3,0,Normal,train
+00069.jpg,N,4,0,Normal,val
+00070.jpg,N,5,0,Normal,test
+00071.jpg,N,4,0,Normal,val
+00072.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00073.jpg,N,5,0,Normal,test
+00074.jpg,N,5,0,Normal,test
+00075.jpg,N,4,0,Normal,val
+00076.jpg,N,3,0,Normal,train
+00077.jpg,N,4,0,Normal,val
+00078.jpg,N,2,0,Normal,train
+00079.jpg,N,5,0,Normal,test
+00080.jpg,N,3,0,Normal,train
+00081.jpg,N,1,0,Normal,train
+00082.jpg,N,2,0,Normal,train
+00083.jpg,N,5,0,Normal,test
+00084.jpg,N,3,0,Normal,train
+00085.jpg,N,4,0,Normal,val
+00086.jpg,N,2,0,Normal,train
+00087.jpg,N,5,0,Normal,test
+00088.jpg,N,3,0,Normal,train
+00089.jpg,N,1,0,Normal,train
+00090.jpg,N,4,0,Normal,val
+00091.jpg,N,2,0,Normal,train
+00092.jpg,N,4,0,Normal,val
+00094.jpg,N,1,0,Normal,train
+00095.jpg,N,1,0,Normal,train
+00096.jpg,N,4,0,Normal,val
+00097.jpg,N,4,0,Normal,val
+00098.jpg,O,5,2,Oedema,test
+00099.jpg,O,5,2,Oedema,test
+00100.jpg,N,1,0,Normal,train
+00101.jpg,N,4,0,Normal,val
+00102.jpg,N,2,0,Normal,train
+00103.jpg,N,1,0,Normal,train
+00104.jpg,N,3,0,Normal,train
+00105.jpg,N,3,0,Normal,train
+00106.jpg,N,1,0,Normal,train
+00107.jpg,N,2,0,Normal,train
+00108.jpg,N,1,0,Normal,train
+00109.jpg,N,1,0,Normal,train
+00110.jpg,N,3,0,Normal,train
+00111.jpg,N,5,0,Normal,test
+00112.jpg,E,1,1,Erythema,train
+00113.jpg,N,1,0,Normal,train
+00114.jpg,N,3,0,Normal,train
+00115.jpg,N,4,0,Normal,val
+00116.jpg,N,2,0,Normal,train
+00117.jpg,N,5,0,Normal,test
+00118.jpg,N,4,0,Normal,val
+00119.jpg,N,4,0,Normal,val
+00120.jpg,N,3,0,Normal,train
+00121.jpg,N,3,0,Normal,train
+00122.jpg,N,3,0,Normal,train
+00123.jpg,N,5,0,Normal,test
+00124.jpg,N,4,0,Normal,val
+00125.jpg,N,3,0,Normal,train
+00126.jpg,N,5,0,Normal,test
+00127.jpg,N,5,0,Normal,test
+00128.jpg,N,5,0,Normal,test
+00129.jpg,N,1,0,Normal,train
+00130.jpg,N,4,0,Normal,val
+00131.jpg,N,2,0,Normal,train
+00132.jpg,N,2,0,Normal,train
+00133.jpg,N,4,0,Normal,val
+00134.jpg,N,3,0,Normal,train
+00135.jpg,N,2,0,Normal,train
+00136.jpg,N,2,0,Normal,train
+00137.jpg,N,4,0,Normal,val
+00138.jpg,N,1,0,Normal,train
+00139.jpg,N,4,0,Normal,val
+00140.jpg,N,1,0,Normal,train
+00141.jpg,N,3,0,Normal,train
+00142.jpg,N,2,0,Normal,train
+00143.jpg,N,3,0,Normal,train
+00144.jpg,N,2,0,Normal,train
+00145.jpg,N,1,0,Normal,train
+00146.jpg,N,3,0,Normal,train
+00147.jpg,N,1,0,Normal,train
+00148.jpg,N,3,0,Normal,train
+00149.jpg,N,4,0,Normal,val
+00150.jpg,N,4,0,Normal,val
+00151.jpg,N,3,0,Normal,train
+00152.jpg,N,3,0,Normal,train
+00153.jpg,N,3,0,Normal,train
+00154.jpg,N,2,0,Normal,train
+00155.jpg,N,4,0,Normal,val
+00156.jpg,N,2,0,Normal,train
+00157.jpg,N,4,0,Normal,val
+00158.jpg,N,3,0,Normal,train
+00159.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00160.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00161.jpg,S,2,6,Stenosis,train
+00162.jpg,S,1,6,Stenosis,train
+00163.jpg,S,2,6,Stenosis,train
+00164.jpg,S,5,6,Stenosis,test
+00165.jpg,S,4,6,Stenosis,val
+00166.jpg,S,1,6,Stenosis,train
+00167.jpg,S,2,6,Stenosis,train
+00168.jpg,S,1,6,Stenosis,train
+00169.jpg,S,5,6,Stenosis,test
+00170.jpg,N,3,0,Normal,train
+00171.jpg,S,2,6,Stenosis,train
+00172.jpg,S,3,6,Stenosis,train
+00173.jpg,S,4,6,Stenosis,val
+00174.jpg,S,4,6,Stenosis,val
+00175.jpg,O,3,2,Oedema,train
+00176.jpg,S,5,6,Stenosis,test
+00177.jpg,S,4,6,Stenosis,val
+00178.jpg,S,4,6,Stenosis,val
+00179.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00180.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00181.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00182.jpg,N,1,0,Normal,train
+00183.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00184.jpg,N,2,0,Normal,train
+00185.jpg,N,2,0,Normal,train
+00186.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00187.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00188.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00189.jpg,N,3,0,Normal,train
+00193.jpg,AU,3,3,Aphthoid Ulcer,train
+00194.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00195.jpg,S,4,6,Stenosis,val
+00196.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00197.jpg,S,2,6,Stenosis,train
+00198.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00199.jpg,N,2,0,Normal,train
+00200.jpg,N,5,0,Normal,test
+00202.jpg,N,3,0,Normal,train
+00203.jpg,N,4,0,Normal,val
+00204.jpg,O,1,2,Oedema,train
+00205.jpg,AU,2,3,Aphthoid Ulcer,train
+00206.jpg,AU,1,3,Aphthoid Ulcer,train
+00207.jpg,AU,2,3,Aphthoid Ulcer,train
+00208.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00209.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00210.jpg,N,1,0,Normal,train
+00211.jpg,N,5,0,Normal,test
+00212.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00213.jpg,N,5,0,Normal,test
+00214.jpg,AU,5,3,Aphthoid Ulcer,test
+00215.jpg,AU,5,3,Aphthoid Ulcer,test
+00216.jpg,N,4,0,Normal,val
+00217.jpg,AU,2,3,Aphthoid Ulcer,train
+00218.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00219.jpg,N,1,0,Normal,train
+00220.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00221.jpg,N,1,0,Normal,train
+00223.jpg,N,5,0,Normal,test
+00224.jpg,N,1,0,Normal,train
+00225.jpg,N,1,0,Normal,train
+00226.jpg,N,5,0,Normal,test
+00227.jpg,N,1,0,Normal,train
+00228.jpg,N,3,0,Normal,train
+00229.jpg,N,2,0,Normal,train
+00230.jpg,N,4,0,Normal,val
+00231.jpg,N,4,0,Normal,val
+00232.jpg,N,4,0,Normal,val
+00233.jpg,N,3,0,Normal,train
+00234.jpg,O,3,2,Oedema,train
+00235.jpg,U>10,4,5,Ulcer >10 mm,val
+00236.jpg,U>10,1,5,Ulcer >10 mm,train
+00237.jpg,U>10,4,5,Ulcer >10 mm,val
+00238.jpg,U>10,5,5,Ulcer >10 mm,test
+00239.jpg,U>10,3,5,Ulcer >10 mm,train
+00240.jpg,U>10,2,5,Ulcer >10 mm,train
+00241.jpg,O,5,2,Oedema,test
+00242.jpg,O,3,2,Oedema,train
+00243.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00244.jpg,U>10,5,5,Ulcer >10 mm,test
+00245.jpg,O,1,2,Oedema,train
+00246.jpg,U>10,2,5,Ulcer >10 mm,train
+00247.jpg,U>10,3,5,Ulcer >10 mm,train
+00248.jpg,N,5,0,Normal,test
+00249.jpg,O,1,2,Oedema,train
+00250.jpg,O,2,2,Oedema,train
+00251.jpg,O,3,2,Oedema,train
+00252.jpg,U>10,5,5,Ulcer >10 mm,test
+00253.jpg,U>10,3,5,Ulcer >10 mm,train
+00254.jpg,U>10,5,5,Ulcer >10 mm,test
+00255.jpg,U>10,3,5,Ulcer >10 mm,train
+00256.jpg,U>10,4,5,Ulcer >10 mm,val
+00257.jpg,U>10,5,5,Ulcer >10 mm,test
+00258.jpg,U>10,3,5,Ulcer >10 mm,train
+00259.jpg,U>10,4,5,Ulcer >10 mm,val
+00260.jpg,U>10,1,5,Ulcer >10 mm,train
+00261.jpg,U>10,2,5,Ulcer >10 mm,train
+00262.jpg,U>10,4,5,Ulcer >10 mm,val
+00263.jpg,U>10,5,5,Ulcer >10 mm,test
+00264.jpg,U>10,3,5,Ulcer >10 mm,train
+00265.jpg,U>10,1,5,Ulcer >10 mm,train
+00266.jpg,U>10,4,5,Ulcer >10 mm,val
+00267.jpg,U>10,5,5,Ulcer >10 mm,test
+00268.jpg,U>10,5,5,Ulcer >10 mm,test
+00269.jpg,U>10,2,5,Ulcer >10 mm,train
+00270.jpg,U>10,4,5,Ulcer >10 mm,val
+00271.jpg,O,5,2,Oedema,test
+00272.jpg,O,1,2,Oedema,train
+00273.jpg,O,1,2,Oedema,train
+00274.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00275.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00276.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00277.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00278.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00279.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00280.jpg,S,1,6,Stenosis,train
+00281.jpg,U>10,3,5,Ulcer >10 mm,train
+00282.jpg,U>10,5,5,Ulcer >10 mm,test
+00283.jpg,U>10,2,5,Ulcer >10 mm,train
+00284.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00285.jpg,U>10,5,5,Ulcer >10 mm,test
+00286.jpg,U>10,5,5,Ulcer >10 mm,test
+00287.jpg,U>10,5,5,Ulcer >10 mm,test
+00288.jpg,U>10,5,5,Ulcer >10 mm,test
+00289.jpg,U>10,1,5,Ulcer >10 mm,train
+00290.jpg,U>10,3,5,Ulcer >10 mm,train
+00291.jpg,S,1,6,Stenosis,train
+00292.jpg,S,5,6,Stenosis,test
+00293.jpg,S,4,6,Stenosis,val
+00294.jpg,S,3,6,Stenosis,train
+00295.jpg,S,2,6,Stenosis,train
+00296.jpg,N,4,0,Normal,val
+00297.jpg,N,1,0,Normal,train
+00298.jpg,N,1,0,Normal,train
+00299.jpg,N,4,0,Normal,val
+00300.jpg,N,1,0,Normal,train
+00301.jpg,AU,3,3,Aphthoid Ulcer,train
+00302.jpg,AU,1,3,Aphthoid Ulcer,train
+00303.jpg,AU,3,3,Aphthoid Ulcer,train
+00304.jpg,N,5,0,Normal,test
+00305.jpg,AU,3,3,Aphthoid Ulcer,train
+00306.jpg,N,5,0,Normal,test
+00307.jpg,E,2,1,Erythema,train
+00308.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00309.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00310.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00311.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00312.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00314.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00315.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00316.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00317.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00318.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00319.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00320.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00321.jpg,U>10,2,5,Ulcer >10 mm,train
+00322.jpg,N,2,0,Normal,train
+00323.jpg,N,2,0,Normal,train
+00324.jpg,E,5,1,Erythema,test
+00325.jpg,E,4,1,Erythema,val
+00326.jpg,E,3,1,Erythema,train
+00327.jpg,E,3,1,Erythema,train
+00328.jpg,E,2,1,Erythema,train
+00329.jpg,E,3,1,Erythema,train
+00330.jpg,E,1,1,Erythema,train
+00331.jpg,E,1,1,Erythema,train
+00332.jpg,E,1,1,Erythema,train
+00333.jpg,N,2,0,Normal,train
+00334.jpg,N,5,0,Normal,test
+00335.jpg,N,3,0,Normal,train
+00336.jpg,N,1,0,Normal,train
+00337.jpg,N,2,0,Normal,train
+00338.jpg,N,4,0,Normal,val
+00339.jpg,N,1,0,Normal,train
+00340.jpg,N,5,0,Normal,test
+00341.jpg,N,1,0,Normal,train
+00342.jpg,N,2,0,Normal,train
+00343.jpg,N,4,0,Normal,val
+00344.jpg,N,2,0,Normal,train
+00345.jpg,N,2,0,Normal,train
+00346.jpg,N,5,0,Normal,test
+00347.jpg,N,2,0,Normal,train
+00348.jpg,AU,4,3,Aphthoid Ulcer,val
+00349.jpg,E,3,1,Erythema,train
+00350.jpg,N,3,0,Normal,train
+00351.jpg,N,4,0,Normal,val
+00352.jpg,N,3,0,Normal,train
+00353.jpg,N,5,0,Normal,test
+00354.jpg,N,3,0,Normal,train
+00355.jpg,N,1,0,Normal,train
+00356.jpg,N,1,0,Normal,train
+00357.jpg,N,3,0,Normal,train
+00358.jpg,N,4,0,Normal,val
+00359.jpg,N,4,0,Normal,val
+00360.jpg,N,3,0,Normal,train
+00361.jpg,N,1,0,Normal,train
+00362.jpg,N,2,0,Normal,train
+00363.jpg,N,5,0,Normal,test
+00364.jpg,N,1,0,Normal,train
+00365.jpg,N,1,0,Normal,train
+00366.jpg,N,2,0,Normal,train
+00367.jpg,N,3,0,Normal,train
+00368.jpg,N,2,0,Normal,train
+00369.jpg,N,3,0,Normal,train
+00370.jpg,N,1,0,Normal,train
+00371.jpg,N,5,0,Normal,test
+00372.jpg,N,4,0,Normal,val
+00373.jpg,N,3,0,Normal,train
+00374.jpg,N,2,0,Normal,train
+00375.jpg,N,1,0,Normal,train
+00376.jpg,N,3,0,Normal,train
+00377.jpg,N,2,0,Normal,train
+00378.jpg,N,2,0,Normal,train
+00379.jpg,N,4,0,Normal,val
+00380.jpg,N,2,0,Normal,train
+00381.jpg,N,2,0,Normal,train
+00382.jpg,N,1,0,Normal,train
+00383.jpg,N,1,0,Normal,train
+00384.jpg,N,1,0,Normal,train
+00385.jpg,N,5,0,Normal,test
+00386.jpg,N,2,0,Normal,train
+00387.jpg,N,2,0,Normal,train
+00388.jpg,N,3,0,Normal,train
+00389.jpg,N,2,0,Normal,train
+00390.jpg,N,1,0,Normal,train
+00391.jpg,N,2,0,Normal,train
+00392.jpg,N,1,0,Normal,train
+00393.jpg,N,5,0,Normal,test
+00394.jpg,N,1,0,Normal,train
+00395.jpg,N,4,0,Normal,val
+00396.jpg,N,5,0,Normal,test
+00397.jpg,N,2,0,Normal,train
+00398.jpg,N,1,0,Normal,train
+00399.jpg,N,1,0,Normal,train
+00400.jpg,N,4,0,Normal,val
+00401.jpg,N,3,0,Normal,train
+00402.jpg,N,3,0,Normal,train
+00403.jpg,N,4,0,Normal,val
+00404.jpg,N,2,0,Normal,train
+00405.jpg,N,5,0,Normal,test
+00406.jpg,N,4,0,Normal,val
+00407.jpg,N,3,0,Normal,train
+00408.jpg,N,1,0,Normal,train
+00409.jpg,N,1,0,Normal,train
+00410.jpg,N,5,0,Normal,test
+00411.jpg,N,1,0,Normal,train
+00412.jpg,N,5,0,Normal,test
+00413.jpg,N,2,0,Normal,train
+00414.jpg,N,3,0,Normal,train
+00415.jpg,N,4,0,Normal,val
+00416.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00417.jpg,N,5,0,Normal,test
+00418.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00419.jpg,N,3,0,Normal,train
+00420.jpg,N,4,0,Normal,val
+00421.jpg,N,4,0,Normal,val
+00422.jpg,N,5,0,Normal,test
+00423.jpg,N,2,0,Normal,train
+00424.jpg,N,3,0,Normal,train
+00425.jpg,N,1,0,Normal,train
+00426.jpg,N,5,0,Normal,test
+00427.jpg,N,2,0,Normal,train
+00428.jpg,N,5,0,Normal,test
+00429.jpg,N,2,0,Normal,train
+00430.jpg,N,3,0,Normal,train
+00431.jpg,N,4,0,Normal,val
+00432.jpg,N,5,0,Normal,test
+00433.jpg,N,2,0,Normal,train
+00434.jpg,N,5,0,Normal,test
+00435.jpg,N,3,0,Normal,train
+00436.jpg,N,5,0,Normal,test
+00437.jpg,N,2,0,Normal,train
+00438.jpg,N,1,0,Normal,train
+00439.jpg,N,1,0,Normal,train
+00440.jpg,N,5,0,Normal,test
+00441.jpg,N,5,0,Normal,test
+00442.jpg,N,4,0,Normal,val
+00443.jpg,N,2,0,Normal,train
+00444.jpg,N,1,0,Normal,train
+00445.jpg,N,2,0,Normal,train
+00446.jpg,N,1,0,Normal,train
+00447.jpg,N,5,0,Normal,test
+00448.jpg,N,5,0,Normal,test
+00449.jpg,N,5,0,Normal,test
+00450.jpg,N,4,0,Normal,val
+00451.jpg,N,2,0,Normal,train
+00452.jpg,N,2,0,Normal,train
+00453.jpg,N,5,0,Normal,test
+00454.jpg,N,5,0,Normal,test
+00455.jpg,N,3,0,Normal,train
+00456.jpg,N,4,0,Normal,val
+00457.jpg,N,1,0,Normal,train
+00458.jpg,N,3,0,Normal,train
+00459.jpg,N,4,0,Normal,val
+00460.jpg,N,4,0,Normal,val
+00461.jpg,N,2,0,Normal,train
+00462.jpg,N,1,0,Normal,train
+00463.jpg,N,3,0,Normal,train
+00464.jpg,N,3,0,Normal,train
+00465.jpg,N,5,0,Normal,test
+00466.jpg,N,5,0,Normal,test
+00467.jpg,N,4,0,Normal,val
+00468.jpg,N,4,0,Normal,val
+00469.jpg,N,3,0,Normal,train
+00470.jpg,N,5,0,Normal,test
+00471.jpg,N,5,0,Normal,test
+00472.jpg,N,2,0,Normal,train
+00473.jpg,N,5,0,Normal,test
+00474.jpg,N,5,0,Normal,test
+00475.jpg,N,3,0,Normal,train
+00476.jpg,N,5,0,Normal,test
+00477.jpg,N,3,0,Normal,train
+00478.jpg,N,5,0,Normal,test
+00479.jpg,N,5,0,Normal,test
+00480.jpg,N,3,0,Normal,train
+00481.jpg,N,2,0,Normal,train
+00482.jpg,N,3,0,Normal,train
+00483.jpg,N,2,0,Normal,train
+00484.jpg,N,4,0,Normal,val
+00485.jpg,N,4,0,Normal,val
+00486.jpg,N,5,0,Normal,test
+00487.jpg,N,4,0,Normal,val
+00488.jpg,N,5,0,Normal,test
+00489.jpg,N,3,0,Normal,train
+00490.jpg,N,2,0,Normal,train
+00491.jpg,N,4,0,Normal,val
+00492.jpg,N,1,0,Normal,train
+00493.jpg,N,5,0,Normal,test
+00494.jpg,N,4,0,Normal,val
+00495.jpg,N,4,0,Normal,val
+00496.jpg,N,1,0,Normal,train
+00497.jpg,N,5,0,Normal,test
+00498.jpg,N,3,0,Normal,train
+00499.jpg,N,3,0,Normal,train
+00500.jpg,N,2,0,Normal,train
+00501.jpg,N,3,0,Normal,train
+00502.jpg,N,4,0,Normal,val
+00503.jpg,N,3,0,Normal,train
+00504.jpg,AU,4,3,Aphthoid Ulcer,val
+00505.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00506.jpg,O,2,2,Oedema,train
+00507.jpg,N,3,0,Normal,train
+00508.jpg,N,5,0,Normal,test
+00509.jpg,N,5,0,Normal,test
+00510.jpg,N,5,0,Normal,test
+00511.jpg,N,5,0,Normal,test
+00512.jpg,N,5,0,Normal,test
+00513.jpg,N,3,0,Normal,train
+00514.jpg,N,4,0,Normal,val
+00515.jpg,N,5,0,Normal,test
+00516.jpg,N,2,0,Normal,train
+00517.jpg,N,4,0,Normal,val
+00518.jpg,N,5,0,Normal,test
+00519.jpg,N,4,0,Normal,val
+00520.jpg,N,1,0,Normal,train
+00521.jpg,N,1,0,Normal,train
+00522.jpg,N,3,0,Normal,train
+00523.jpg,N,1,0,Normal,train
+00524.jpg,N,3,0,Normal,train
+00525.jpg,N,5,0,Normal,test
+00526.jpg,N,3,0,Normal,train
+00527.jpg,N,1,0,Normal,train
+00528.jpg,N,1,0,Normal,train
+00529.jpg,N,4,0,Normal,val
+00530.jpg,N,2,0,Normal,train
+00531.jpg,N,4,0,Normal,val
+00532.jpg,N,2,0,Normal,train
+00533.jpg,N,2,0,Normal,train
+00534.jpg,N,1,0,Normal,train
+00535.jpg,N,4,0,Normal,val
+00536.jpg,N,4,0,Normal,val
+00537.jpg,N,1,0,Normal,train
+00538.jpg,N,5,0,Normal,test
+00539.jpg,N,4,0,Normal,val
+00540.jpg,N,5,0,Normal,test
+00541.jpg,N,2,0,Normal,train
+00542.jpg,N,2,0,Normal,train
+00543.jpg,N,5,0,Normal,test
+00544.jpg,N,5,0,Normal,test
+00545.jpg,N,4,0,Normal,val
+00546.jpg,N,1,0,Normal,train
+00547.jpg,N,1,0,Normal,train
+00548.jpg,N,1,0,Normal,train
+00549.jpg,N,1,0,Normal,train
+00550.jpg,N,3,0,Normal,train
+00551.jpg,N,1,0,Normal,train
+00552.jpg,N,2,0,Normal,train
+00553.jpg,N,2,0,Normal,train
+00554.jpg,N,3,0,Normal,train
+00555.jpg,N,5,0,Normal,test
+00556.jpg,N,5,0,Normal,test
+00557.jpg,N,1,0,Normal,train
+00558.jpg,N,5,0,Normal,test
+00559.jpg,N,2,0,Normal,train
+00560.jpg,N,2,0,Normal,train
+00561.jpg,N,2,0,Normal,train
+00562.jpg,N,1,0,Normal,train
+00563.jpg,N,4,0,Normal,val
+00564.jpg,N,5,0,Normal,test
+00565.jpg,N,3,0,Normal,train
+00566.jpg,N,3,0,Normal,train
+00567.jpg,N,2,0,Normal,train
+00568.jpg,N,5,0,Normal,test
+00569.jpg,N,4,0,Normal,val
+00570.jpg,N,1,0,Normal,train
+00571.jpg,N,3,0,Normal,train
+00572.jpg,N,2,0,Normal,train
+00573.jpg,N,3,0,Normal,train
+00574.jpg,N,3,0,Normal,train
+00575.jpg,N,5,0,Normal,test
+00576.jpg,N,4,0,Normal,val
+00577.jpg,N,5,0,Normal,test
+00578.jpg,N,4,0,Normal,val
+00579.jpg,N,2,0,Normal,train
+00580.jpg,N,4,0,Normal,val
+00581.jpg,N,4,0,Normal,val
+00582.jpg,N,2,0,Normal,train
+00583.jpg,N,1,0,Normal,train
+00584.jpg,N,5,0,Normal,test
+00585.jpg,N,4,0,Normal,val
+00586.jpg,N,5,0,Normal,test
+00587.jpg,N,3,0,Normal,train
+00588.jpg,N,4,0,Normal,val
+00589.jpg,N,4,0,Normal,val
+00590.jpg,N,1,0,Normal,train
+00591.jpg,N,3,0,Normal,train
+00592.jpg,N,5,0,Normal,test
+00593.jpg,N,4,0,Normal,val
+00594.jpg,N,5,0,Normal,test
+00595.jpg,N,2,0,Normal,train
+00596.jpg,N,5,0,Normal,test
+00597.jpg,N,5,0,Normal,test
+00598.jpg,N,4,0,Normal,val
+00599.jpg,N,1,0,Normal,train
+00600.jpg,N,1,0,Normal,train
+00601.jpg,N,5,0,Normal,test
+00602.jpg,N,4,0,Normal,val
+00603.jpg,N,2,0,Normal,train
+00604.jpg,N,3,0,Normal,train
+00605.jpg,N,3,0,Normal,train
+00606.jpg,N,2,0,Normal,train
+00607.jpg,N,2,0,Normal,train
+00608.jpg,N,5,0,Normal,test
+00609.jpg,N,4,0,Normal,val
+00610.jpg,N,5,0,Normal,test
+00611.jpg,N,2,0,Normal,train
+00612.jpg,N,4,0,Normal,val
+00613.jpg,U>10,1,5,Ulcer >10 mm,train
+00614.jpg,U>10,1,5,Ulcer >10 mm,train
+00615.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00616.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00617.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00618.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00619.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00621.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00622.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00623.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00624.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00625.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00626.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00627.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00628.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00629.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00630.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00631.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00632.jpg,U>10,5,5,Ulcer >10 mm,test
+00633.jpg,U>10,2,5,Ulcer >10 mm,train
+00634.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00635.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00636.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00637.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00638.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00639.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00640.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00641.jpg,AU,3,3,Aphthoid Ulcer,train
+00642.jpg,U>10,1,5,Ulcer >10 mm,train
+00643.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00644.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00645.jpg,AU,3,3,Aphthoid Ulcer,train
+00646.jpg,AU,3,3,Aphthoid Ulcer,train
+00647.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00648.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00649.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00650.jpg,N,1,0,Normal,train
+00651.jpg,N,1,0,Normal,train
+00652.jpg,N,5,0,Normal,test
+00653.jpg,N,3,0,Normal,train
+00654.jpg,N,1,0,Normal,train
+00655.jpg,N,1,0,Normal,train
+00656.jpg,N,1,0,Normal,train
+00657.jpg,N,3,0,Normal,train
+00658.jpg,N,2,0,Normal,train
+00659.jpg,N,3,0,Normal,train
+00660.jpg,N,1,0,Normal,train
+00661.jpg,N,4,0,Normal,val
+00662.jpg,N,3,0,Normal,train
+00663.jpg,N,2,0,Normal,train
+00664.jpg,N,4,0,Normal,val
+00665.jpg,N,2,0,Normal,train
+00666.jpg,N,2,0,Normal,train
+00667.jpg,N,5,0,Normal,test
+00668.jpg,N,1,0,Normal,train
+00669.jpg,N,4,0,Normal,val
+00670.jpg,N,3,0,Normal,train
+00671.jpg,N,2,0,Normal,train
+00672.jpg,N,5,0,Normal,test
+00673.jpg,N,5,0,Normal,test
+00674.jpg,N,5,0,Normal,test
+00675.jpg,N,3,0,Normal,train
+00676.jpg,N,1,0,Normal,train
+00677.jpg,N,4,0,Normal,val
+00678.jpg,N,4,0,Normal,val
+00679.jpg,N,1,0,Normal,train
+00680.jpg,N,3,0,Normal,train
+00681.jpg,N,3,0,Normal,train
+00682.jpg,N,4,0,Normal,val
+00683.jpg,S,5,6,Stenosis,test
+00684.jpg,S,1,6,Stenosis,train
+00685.jpg,S,1,6,Stenosis,train
+00686.jpg,S,3,6,Stenosis,train
+00687.jpg,S,2,6,Stenosis,train
+00688.jpg,S,3,6,Stenosis,train
+00689.jpg,S,1,6,Stenosis,train
+00690.jpg,S,4,6,Stenosis,val
+00691.jpg,S,4,6,Stenosis,val
+00692.jpg,S,3,6,Stenosis,train
+00693.jpg,S,4,6,Stenosis,val
+00694.jpg,S,3,6,Stenosis,train
+00695.jpg,S,3,6,Stenosis,train
+00696.jpg,S,2,6,Stenosis,train
+00697.jpg,S,2,6,Stenosis,train
+00698.jpg,S,5,6,Stenosis,test
+00699.jpg,S,4,6,Stenosis,val
+00700.jpg,S,5,6,Stenosis,test
+00701.jpg,S,3,6,Stenosis,train
+00702.jpg,S,2,6,Stenosis,train
+00703.jpg,O,4,2,Oedema,val
+00704.jpg,N,4,0,Normal,val
+00705.jpg,N,1,0,Normal,train
+00706.jpg,N,2,0,Normal,train
+00711.jpg,O,2,2,Oedema,train
+00712.jpg,O,3,2,Oedema,train
+00713.jpg,O,4,2,Oedema,val
+00714.jpg,O,2,2,Oedema,train
+00715.jpg,O,4,2,Oedema,val
+00716.jpg,O,5,2,Oedema,test
+00717.jpg,O,2,2,Oedema,train
+00718.jpg,O,4,2,Oedema,val
+00719.jpg,O,5,2,Oedema,test
+00720.jpg,O,5,2,Oedema,test
+00721.jpg,O,3,2,Oedema,train
+00722.jpg,O,2,2,Oedema,train
+00723.jpg,O,1,2,Oedema,train
+00724.jpg,O,5,2,Oedema,test
+00725.jpg,O,2,2,Oedema,train
+00726.jpg,O,4,2,Oedema,val
+00727.jpg,O,4,2,Oedema,val
+00728.jpg,O,1,2,Oedema,train
+00729.jpg,O,3,2,Oedema,train
+00730.jpg,O,4,2,Oedema,val
+00731.jpg,O,3,2,Oedema,train
+00732.jpg,O,1,2,Oedema,train
+00733.jpg,O,3,2,Oedema,train
+00734.jpg,O,1,2,Oedema,train
+00735.jpg,O,1,2,Oedema,train
+00736.jpg,O,5,2,Oedema,test
+00737.jpg,O,4,2,Oedema,val
+00738.jpg,S,3,6,Stenosis,train
+00739.jpg,S,1,6,Stenosis,train
+00740.jpg,S,5,6,Stenosis,test
+00741.jpg,S,5,6,Stenosis,test
+00742.jpg,S,3,6,Stenosis,train
+00743.jpg,S,3,6,Stenosis,train
+00744.jpg,S,1,6,Stenosis,train
+00745.jpg,O,2,2,Oedema,train
+00746.jpg,O,4,2,Oedema,val
+00747.jpg,O,4,2,Oedema,val
+00748.jpg,O,5,2,Oedema,test
+00749.jpg,O,2,2,Oedema,train
+00750.jpg,O,5,2,Oedema,test
+00751.jpg,O,3,2,Oedema,train
+00752.jpg,O,5,2,Oedema,test
+00753.jpg,O,4,2,Oedema,val
+00754.jpg,O,5,2,Oedema,test
+00755.jpg,O,3,2,Oedema,train
+00756.jpg,O,5,2,Oedema,test
+00757.jpg,O,5,2,Oedema,test
+00758.jpg,O,3,2,Oedema,train
+00759.jpg,O,3,2,Oedema,train
+00760.jpg,O,5,2,Oedema,test
+00761.jpg,O,2,2,Oedema,train
+00762.jpg,O,1,2,Oedema,train
+00763.jpg,O,2,2,Oedema,train
+00764.jpg,O,5,2,Oedema,test
+00765.jpg,O,3,2,Oedema,train
+00766.jpg,O,2,2,Oedema,train
+00767.jpg,O,2,2,Oedema,train
+00768.jpg,O,3,2,Oedema,train
+00769.jpg,O,3,2,Oedema,train
+00770.jpg,O,1,2,Oedema,train
+00771.jpg,O,1,2,Oedema,train
+00772.jpg,O,3,2,Oedema,train
+00773.jpg,O,4,2,Oedema,val
+00774.jpg,O,5,2,Oedema,test
+00775.jpg,O,3,2,Oedema,train
+00776.jpg,O,1,2,Oedema,train
+00777.jpg,O,4,2,Oedema,val
+00778.jpg,U>10,3,5,Ulcer >10 mm,train
+00779.jpg,U>10,1,5,Ulcer >10 mm,train
+00780.jpg,S,5,6,Stenosis,test
+00781.jpg,S,1,6,Stenosis,train
+00782.jpg,U>10,4,5,Ulcer >10 mm,val
+00783.jpg,O,3,2,Oedema,train
+00784.jpg,U>10,3,5,Ulcer >10 mm,train
+00785.jpg,U>10,2,5,Ulcer >10 mm,train
+00786.jpg,U>10,1,5,Ulcer >10 mm,train
+00787.jpg,U>10,5,5,Ulcer >10 mm,test
+00788.jpg,S,2,6,Stenosis,train
+00789.jpg,S,4,6,Stenosis,val
+00790.jpg,S,4,6,Stenosis,val
+00791.jpg,S,4,6,Stenosis,val
+00792.jpg,S,4,6,Stenosis,val
+00793.jpg,S,1,6,Stenosis,train
+00794.jpg,S,4,6,Stenosis,val
+00795.jpg,S,1,6,Stenosis,train
+00796.jpg,S,3,6,Stenosis,train
+00797.jpg,S,1,6,Stenosis,train
+00798.jpg,S,1,6,Stenosis,train
+00799.jpg,S,5,6,Stenosis,test
+00800.jpg,U>10,4,5,Ulcer >10 mm,val
+00801.jpg,U>10,4,5,Ulcer >10 mm,val
+00802.jpg,U>10,3,5,Ulcer >10 mm,train
+00803.jpg,U>10,5,5,Ulcer >10 mm,test
+00804.jpg,U>10,4,5,Ulcer >10 mm,val
+00805.jpg,U>10,3,5,Ulcer >10 mm,train
+00806.jpg,U>10,2,5,Ulcer >10 mm,train
+00807.jpg,U>10,4,5,Ulcer >10 mm,val
+00808.jpg,U>10,5,5,Ulcer >10 mm,test
+00809.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00810.jpg,S,5,6,Stenosis,test
+00811.jpg,S,4,6,Stenosis,val
+00812.jpg,S,1,6,Stenosis,train
+00813.jpg,S,1,6,Stenosis,train
+00814.jpg,S,3,6,Stenosis,train
+00815.jpg,S,5,6,Stenosis,test
+00816.jpg,S,1,6,Stenosis,train
+00817.jpg,S,4,6,Stenosis,val
+00818.jpg,S,3,6,Stenosis,train
+00819.jpg,S,1,6,Stenosis,train
+00820.jpg,S,5,6,Stenosis,test
+00821.jpg,S,4,6,Stenosis,val
+00822.jpg,S,5,6,Stenosis,test
+00823.jpg,S,3,6,Stenosis,train
+00824.jpg,S,5,6,Stenosis,test
+00825.jpg,S,1,6,Stenosis,train
+00826.jpg,S,4,6,Stenosis,val
+00827.jpg,S,4,6,Stenosis,val
+00828.jpg,S,2,6,Stenosis,train
+00829.jpg,S,2,6,Stenosis,train
+00830.jpg,S,4,6,Stenosis,val
+00831.jpg,S,1,6,Stenosis,train
+00832.jpg,S,1,6,Stenosis,train
+00833.jpg,S,5,6,Stenosis,test
+00834.jpg,S,1,6,Stenosis,train
+00835.jpg,S,2,6,Stenosis,train
+00836.jpg,S,2,6,Stenosis,train
+00837.jpg,S,4,6,Stenosis,val
+00838.jpg,S,2,6,Stenosis,train
+00839.jpg,S,1,6,Stenosis,train
+00840.jpg,S,2,6,Stenosis,train
+00841.jpg,S,3,6,Stenosis,train
+00842.jpg,S,1,6,Stenosis,train
+00843.jpg,S,3,6,Stenosis,train
+00844.jpg,S,1,6,Stenosis,train
+00845.jpg,S,5,6,Stenosis,test
+00846.jpg,S,3,6,Stenosis,train
+00847.jpg,U>10,4,5,Ulcer >10 mm,val
+00848.jpg,U>10,1,5,Ulcer >10 mm,train
+00849.jpg,U>10,5,5,Ulcer >10 mm,test
+00850.jpg,S,3,6,Stenosis,train
+00851.jpg,U>10,1,5,Ulcer >10 mm,train
+00852.jpg,U>10,5,5,Ulcer >10 mm,test
+00853.jpg,S,1,6,Stenosis,train
+00854.jpg,S,4,6,Stenosis,val
+00855.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00856.jpg,S,2,6,Stenosis,train
+00857.jpg,S,5,6,Stenosis,test
+00858.jpg,S,2,6,Stenosis,train
+00859.jpg,S,3,6,Stenosis,train
+00860.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00861.jpg,S,5,6,Stenosis,test
+00862.jpg,S,5,6,Stenosis,test
+00863.jpg,S,3,6,Stenosis,train
+00864.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00865.jpg,O,5,2,Oedema,test
+00866.jpg,O,5,2,Oedema,test
+00867.jpg,O,3,2,Oedema,train
+00868.jpg,O,2,2,Oedema,train
+00869.jpg,O,2,2,Oedema,train
+00870.jpg,O,3,2,Oedema,train
+00871.jpg,O,3,2,Oedema,train
+00872.jpg,O,1,2,Oedema,train
+00873.jpg,O,5,2,Oedema,test
+00874.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00875.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00876.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00877.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00878.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00879.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00880.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00881.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00882.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00883.jpg,U>10,4,5,Ulcer >10 mm,val
+00884.jpg,U>10,3,5,Ulcer >10 mm,train
+00885.jpg,U>10,4,5,Ulcer >10 mm,val
+00886.jpg,U>10,2,5,Ulcer >10 mm,train
+00887.jpg,U>10,2,5,Ulcer >10 mm,train
+00888.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00889.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00890.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00891.jpg,U>10,4,5,Ulcer >10 mm,val
+00892.jpg,O,5,2,Oedema,test
+00893.jpg,O,1,2,Oedema,train
+00894.jpg,S,3,6,Stenosis,train
+00895.jpg,O,5,2,Oedema,test
+00896.jpg,O,5,2,Oedema,test
+00897.jpg,O,5,2,Oedema,test
+00898.jpg,O,4,2,Oedema,val
+00899.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00900.jpg,S,5,6,Stenosis,test
+00901.jpg,S,1,6,Stenosis,train
+00902.jpg,S,3,6,Stenosis,train
+00903.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00904.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00905.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00906.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00907.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+00908.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00909.jpg,U>10,1,5,Ulcer >10 mm,train
+00910.jpg,O,5,2,Oedema,test
+00911.jpg,O,2,2,Oedema,train
+00912.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00913.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00914.jpg,U>10,5,5,Ulcer >10 mm,test
+00915.jpg,U>10,3,5,Ulcer >10 mm,train
+00916.jpg,U>10,2,5,Ulcer >10 mm,train
+00917.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+00918.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+00919.jpg,U>10,1,5,Ulcer >10 mm,train
+00920.jpg,U>10,3,5,Ulcer >10 mm,train
+00921.jpg,U>10,4,5,Ulcer >10 mm,val
+00922.jpg,U>10,4,5,Ulcer >10 mm,val
+00923.jpg,N,2,0,Normal,train
+00924.jpg,S,3,6,Stenosis,train
+00925.jpg,S,3,6,Stenosis,train
+00926.jpg,O,2,2,Oedema,train
+00927.jpg,O,2,2,Oedema,train
+00928.jpg,O,3,2,Oedema,train
+00929.jpg,AU,4,3,Aphthoid Ulcer,val
+00930.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+00931.jpg,O,1,2,Oedema,train
+00932.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+00933.jpg,N,2,0,Normal,train
+00934.jpg,N,5,0,Normal,test
+00935.jpg,U>10,2,5,Ulcer >10 mm,train
+00936.jpg,U>10,2,5,Ulcer >10 mm,train
+00937.jpg,N,2,0,Normal,train
+00938.jpg,N,5,0,Normal,test
+00939.jpg,O,5,2,Oedema,test
+00940.jpg,N,1,0,Normal,train
+00941.jpg,N,1,0,Normal,train
+00942.jpg,N,4,0,Normal,val
+00943.jpg,N,1,0,Normal,train
+00944.jpg,N,2,0,Normal,train
+00945.jpg,N,4,0,Normal,val
+00946.jpg,N,4,0,Normal,val
+00947.jpg,N,1,0,Normal,train
+00948.jpg,N,4,0,Normal,val
+00949.jpg,N,3,0,Normal,train
+00950.jpg,N,2,0,Normal,train
+00951.jpg,N,1,0,Normal,train
+00952.jpg,N,3,0,Normal,train
+00953.jpg,N,1,0,Normal,train
+00954.jpg,N,2,0,Normal,train
+00955.jpg,AU,3,3,Aphthoid Ulcer,train
+00956.jpg,AU,1,3,Aphthoid Ulcer,train
+00957.jpg,N,3,0,Normal,train
+00958.jpg,N,5,0,Normal,test
+00959.jpg,N,5,0,Normal,test
+00960.jpg,N,5,0,Normal,test
+00961.jpg,N,1,0,Normal,train
+00962.jpg,N,3,0,Normal,train
+00963.jpg,N,2,0,Normal,train
+00964.jpg,N,5,0,Normal,test
+00965.jpg,N,2,0,Normal,train
+00966.jpg,N,1,0,Normal,train
+00967.jpg,N,2,0,Normal,train
+00968.jpg,N,3,0,Normal,train
+00969.jpg,N,1,0,Normal,train
+00970.jpg,N,1,0,Normal,train
+00971.jpg,N,1,0,Normal,train
+00972.jpg,N,5,0,Normal,test
+00973.jpg,N,3,0,Normal,train
+00974.jpg,N,4,0,Normal,val
+00975.jpg,N,3,0,Normal,train
+00976.jpg,N,1,0,Normal,train
+00977.jpg,N,4,0,Normal,val
+00978.jpg,N,1,0,Normal,train
+00979.jpg,N,3,0,Normal,train
+00980.jpg,N,5,0,Normal,test
+00981.jpg,N,3,0,Normal,train
+00982.jpg,N,2,0,Normal,train
+00983.jpg,N,1,0,Normal,train
+00984.jpg,N,2,0,Normal,train
+00985.jpg,N,2,0,Normal,train
+00986.jpg,N,2,0,Normal,train
+00987.jpg,N,4,0,Normal,val
+00988.jpg,N,2,0,Normal,train
+00989.jpg,N,1,0,Normal,train
+00990.jpg,N,5,0,Normal,test
+00991.jpg,N,4,0,Normal,val
+00992.jpg,N,1,0,Normal,train
+00993.jpg,N,4,0,Normal,val
+00994.jpg,N,1,0,Normal,train
+00995.jpg,N,2,0,Normal,train
+00996.jpg,N,2,0,Normal,train
+00997.jpg,N,2,0,Normal,train
+00998.jpg,N,3,0,Normal,train
+00999.jpg,N,2,0,Normal,train
+01000.jpg,N,3,0,Normal,train
+01001.jpg,N,2,0,Normal,train
+01002.jpg,N,5,0,Normal,test
+01003.jpg,N,4,0,Normal,val
+01004.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01005.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01006.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01007.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01008.jpg,U>10,5,5,Ulcer >10 mm,test
+01009.jpg,U>10,2,5,Ulcer >10 mm,train
+01010.jpg,U>10,1,5,Ulcer >10 mm,train
+01011.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01012.jpg,E,3,1,Erythema,train
+01013.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01014.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01015.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01016.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01017.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01018.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01019.jpg,AU,5,3,Aphthoid Ulcer,test
+01020.jpg,AU,1,3,Aphthoid Ulcer,train
+01021.jpg,AU,2,3,Aphthoid Ulcer,train
+01023.jpg,E,4,1,Erythema,val
+01024.jpg,E,1,1,Erythema,train
+01025.jpg,E,1,1,Erythema,train
+01026.jpg,E,2,1,Erythema,train
+01027.jpg,E,5,1,Erythema,test
+01028.jpg,E,3,1,Erythema,train
+01029.jpg,E,1,1,Erythema,train
+01030.jpg,E,5,1,Erythema,test
+01031.jpg,E,3,1,Erythema,train
+01032.jpg,E,2,1,Erythema,train
+01033.jpg,E,2,1,Erythema,train
+01034.jpg,E,3,1,Erythema,train
+01035.jpg,E,1,1,Erythema,train
+01036.jpg,E,5,1,Erythema,test
+01037.jpg,E,3,1,Erythema,train
+01038.jpg,E,3,1,Erythema,train
+01039.jpg,E,2,1,Erythema,train
+01040.jpg,E,5,1,Erythema,test
+01041.jpg,E,3,1,Erythema,train
+01042.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01043.jpg,E,4,1,Erythema,val
+01044.jpg,E,3,1,Erythema,train
+01045.jpg,E,2,1,Erythema,train
+01046.jpg,E,4,1,Erythema,val
+01047.jpg,E,5,1,Erythema,test
+01048.jpg,E,2,1,Erythema,train
+01049.jpg,E,5,1,Erythema,test
+01050.jpg,E,2,1,Erythema,train
+01051.jpg,E,2,1,Erythema,train
+01052.jpg,E,2,1,Erythema,train
+01053.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01054.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01055.jpg,E,5,1,Erythema,test
+01056.jpg,E,5,1,Erythema,test
+01057.jpg,E,3,1,Erythema,train
+01058.jpg,E,1,1,Erythema,train
+01059.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01060.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01061.jpg,E,4,1,Erythema,val
+01062.jpg,N,5,0,Normal,test
+01063.jpg,N,1,0,Normal,train
+01064.jpg,N,4,0,Normal,val
+01065.jpg,N,5,0,Normal,test
+01066.jpg,N,3,0,Normal,train
+01067.jpg,N,1,0,Normal,train
+01068.jpg,N,3,0,Normal,train
+01069.jpg,N,1,0,Normal,train
+01070.jpg,N,5,0,Normal,test
+01071.jpg,N,3,0,Normal,train
+01072.jpg,N,5,0,Normal,test
+01073.jpg,N,2,0,Normal,train
+01074.jpg,E,3,1,Erythema,train
+01075.jpg,N,2,0,Normal,train
+01076.jpg,N,5,0,Normal,test
+01077.jpg,N,1,0,Normal,train
+01078.jpg,N,3,0,Normal,train
+01079.jpg,N,4,0,Normal,val
+01080.jpg,N,5,0,Normal,test
+01081.jpg,N,1,0,Normal,train
+01082.jpg,N,4,0,Normal,val
+01083.jpg,N,5,0,Normal,test
+01084.jpg,N,1,0,Normal,train
+01085.jpg,N,4,0,Normal,val
+01086.jpg,N,2,0,Normal,train
+01087.jpg,N,4,0,Normal,val
+01088.jpg,N,3,0,Normal,train
+01089.jpg,N,2,0,Normal,train
+01090.jpg,N,4,0,Normal,val
+01091.jpg,N,3,0,Normal,train
+01092.jpg,N,4,0,Normal,val
+01093.jpg,N,1,0,Normal,train
+01094.jpg,N,5,0,Normal,test
+01095.jpg,N,5,0,Normal,test
+01096.jpg,N,1,0,Normal,train
+01097.jpg,N,2,0,Normal,train
+01098.jpg,N,5,0,Normal,test
+01099.jpg,N,2,0,Normal,train
+01100.jpg,N,1,0,Normal,train
+01101.jpg,N,3,0,Normal,train
+01102.jpg,N,4,0,Normal,val
+01103.jpg,N,5,0,Normal,test
+01104.jpg,N,4,0,Normal,val
+01105.jpg,N,5,0,Normal,test
+01106.jpg,N,4,0,Normal,val
+01107.jpg,N,1,0,Normal,train
+01108.jpg,N,1,0,Normal,train
+01109.jpg,N,3,0,Normal,train
+01110.jpg,N,3,0,Normal,train
+01111.jpg,N,2,0,Normal,train
+01112.jpg,N,3,0,Normal,train
+01113.jpg,N,3,0,Normal,train
+01114.jpg,N,3,0,Normal,train
+01115.jpg,N,2,0,Normal,train
+01116.jpg,N,5,0,Normal,test
+01117.jpg,N,2,0,Normal,train
+01118.jpg,N,2,0,Normal,train
+01119.jpg,N,5,0,Normal,test
+01120.jpg,N,4,0,Normal,val
+01121.jpg,N,2,0,Normal,train
+01122.jpg,N,4,0,Normal,val
+01123.jpg,N,5,0,Normal,test
+01124.jpg,AU,3,3,Aphthoid Ulcer,train
+01125.jpg,N,2,0,Normal,train
+01126.jpg,O,5,2,Oedema,test
+01127.jpg,N,5,0,Normal,test
+01128.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01129.jpg,N,1,0,Normal,train
+01130.jpg,N,3,0,Normal,train
+01131.jpg,N,4,0,Normal,val
+01132.jpg,N,1,0,Normal,train
+01133.jpg,N,3,0,Normal,train
+01134.jpg,N,2,0,Normal,train
+01135.jpg,N,5,0,Normal,test
+01136.jpg,N,2,0,Normal,train
+01137.jpg,N,3,0,Normal,train
+01138.jpg,N,5,0,Normal,test
+01139.jpg,N,3,0,Normal,train
+01140.jpg,N,2,0,Normal,train
+01141.jpg,N,2,0,Normal,train
+01142.jpg,N,4,0,Normal,val
+01143.jpg,U>10,3,5,Ulcer >10 mm,train
+01144.jpg,U>10,2,5,Ulcer >10 mm,train
+01145.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01146.jpg,E,3,1,Erythema,train
+01147.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01148.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01149.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01150.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01151.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01152.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01153.jpg,N,3,0,Normal,train
+01154.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01155.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01156.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01157.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01158.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01159.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01160.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01161.jpg,AU,2,3,Aphthoid Ulcer,train
+01162.jpg,AU,4,3,Aphthoid Ulcer,val
+01163.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01164.jpg,AU,3,3,Aphthoid Ulcer,train
+01165.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01166.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01167.jpg,AU,4,3,Aphthoid Ulcer,val
+01168.jpg,AU,5,3,Aphthoid Ulcer,test
+01169.jpg,AU,1,3,Aphthoid Ulcer,train
+01170.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01171.jpg,AU,1,3,Aphthoid Ulcer,train
+01172.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01173.jpg,AU,4,3,Aphthoid Ulcer,val
+01174.jpg,AU,1,3,Aphthoid Ulcer,train
+01175.jpg,AU,1,3,Aphthoid Ulcer,train
+01176.jpg,AU,5,3,Aphthoid Ulcer,test
+01177.jpg,AU,4,3,Aphthoid Ulcer,val
+01178.jpg,AU,3,3,Aphthoid Ulcer,train
+01179.jpg,AU,4,3,Aphthoid Ulcer,val
+01180.jpg,AU,1,3,Aphthoid Ulcer,train
+01181.jpg,AU,1,3,Aphthoid Ulcer,train
+01182.jpg,AU,3,3,Aphthoid Ulcer,train
+01183.jpg,E,5,1,Erythema,test
+01184.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01185.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01186.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01187.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01188.jpg,E,3,1,Erythema,train
+01189.jpg,E,3,1,Erythema,train
+01190.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01191.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01192.jpg,E,4,1,Erythema,val
+01193.jpg,E,5,1,Erythema,test
+01194.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01195.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01196.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01197.jpg,AU,2,3,Aphthoid Ulcer,train
+01198.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01199.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01200.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01201.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01202.jpg,E,1,1,Erythema,train
+01203.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01204.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01205.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01206.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01207.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01208.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01209.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01210.jpg,E,3,1,Erythema,train
+01211.jpg,E,2,1,Erythema,train
+01212.jpg,E,4,1,Erythema,val
+01213.jpg,E,1,1,Erythema,train
+01214.jpg,AU,4,3,Aphthoid Ulcer,val
+01215.jpg,E,1,1,Erythema,train
+01216.jpg,AU,1,3,Aphthoid Ulcer,train
+01217.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01218.jpg,AU,4,3,Aphthoid Ulcer,val
+01219.jpg,AU,4,3,Aphthoid Ulcer,val
+01220.jpg,AU,3,3,Aphthoid Ulcer,train
+01221.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01222.jpg,E,2,1,Erythema,train
+01223.jpg,E,3,1,Erythema,train
+01224.jpg,AU,3,3,Aphthoid Ulcer,train
+01225.jpg,AU,2,3,Aphthoid Ulcer,train
+01226.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01227.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01228.jpg,AU,3,3,Aphthoid Ulcer,train
+01229.jpg,E,4,1,Erythema,val
+01230.jpg,AU,5,3,Aphthoid Ulcer,test
+01231.jpg,AU,2,3,Aphthoid Ulcer,train
+01232.jpg,E,5,1,Erythema,test
+01233.jpg,AU,5,3,Aphthoid Ulcer,test
+01234.jpg,AU,1,3,Aphthoid Ulcer,train
+01235.jpg,AU,3,3,Aphthoid Ulcer,train
+01236.jpg,AU,1,3,Aphthoid Ulcer,train
+01237.jpg,AU,1,3,Aphthoid Ulcer,train
+01238.jpg,AU,4,3,Aphthoid Ulcer,val
+01239.jpg,AU,1,3,Aphthoid Ulcer,train
+01240.jpg,AU,2,3,Aphthoid Ulcer,train
+01241.jpg,AU,4,3,Aphthoid Ulcer,val
+01242.jpg,AU,2,3,Aphthoid Ulcer,train
+01243.jpg,AU,2,3,Aphthoid Ulcer,train
+01244.jpg,AU,5,3,Aphthoid Ulcer,test
+01245.jpg,AU,5,3,Aphthoid Ulcer,test
+01246.jpg,AU,2,3,Aphthoid Ulcer,train
+01247.jpg,AU,4,3,Aphthoid Ulcer,val
+01248.jpg,AU,4,3,Aphthoid Ulcer,val
+01249.jpg,AU,3,3,Aphthoid Ulcer,train
+01250.jpg,AU,5,3,Aphthoid Ulcer,test
+01251.jpg,AU,5,3,Aphthoid Ulcer,test
+01252.jpg,AU,3,3,Aphthoid Ulcer,train
+01253.jpg,AU,5,3,Aphthoid Ulcer,test
+01254.jpg,AU,3,3,Aphthoid Ulcer,train
+01255.jpg,AU,2,3,Aphthoid Ulcer,train
+01256.jpg,E,4,1,Erythema,val
+01257.jpg,AU,4,3,Aphthoid Ulcer,val
+01258.jpg,AU,3,3,Aphthoid Ulcer,train
+01259.jpg,AU,3,3,Aphthoid Ulcer,train
+01260.jpg,AU,4,3,Aphthoid Ulcer,val
+01261.jpg,AU,5,3,Aphthoid Ulcer,test
+01262.jpg,AU,2,3,Aphthoid Ulcer,train
+01263.jpg,AU,1,3,Aphthoid Ulcer,train
+01264.jpg,AU,4,3,Aphthoid Ulcer,val
+01265.jpg,AU,3,3,Aphthoid Ulcer,train
+01266.jpg,AU,3,3,Aphthoid Ulcer,train
+01267.jpg,AU,3,3,Aphthoid Ulcer,train
+01268.jpg,AU,2,3,Aphthoid Ulcer,train
+01269.jpg,AU,4,3,Aphthoid Ulcer,val
+01270.jpg,AU,2,3,Aphthoid Ulcer,train
+01271.jpg,N,2,0,Normal,train
+01272.jpg,N,1,0,Normal,train
+01273.jpg,N,1,0,Normal,train
+01274.jpg,N,2,0,Normal,train
+01275.jpg,N,1,0,Normal,train
+01276.jpg,N,2,0,Normal,train
+01277.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01278.jpg,AU,5,3,Aphthoid Ulcer,test
+01279.jpg,AU,5,3,Aphthoid Ulcer,test
+01280.jpg,AU,3,3,Aphthoid Ulcer,train
+01281.jpg,AU,2,3,Aphthoid Ulcer,train
+01282.jpg,AU,4,3,Aphthoid Ulcer,val
+01283.jpg,N,5,0,Normal,test
+01284.jpg,N,2,0,Normal,train
+01285.jpg,N,5,0,Normal,test
+01286.jpg,N,3,0,Normal,train
+01287.jpg,N,2,0,Normal,train
+01288.jpg,N,5,0,Normal,test
+01289.jpg,N,1,0,Normal,train
+01290.jpg,N,1,0,Normal,train
+01291.jpg,N,4,0,Normal,val
+01292.jpg,N,5,0,Normal,test
+01293.jpg,N,1,0,Normal,train
+01294.jpg,N,4,0,Normal,val
+01295.jpg,N,5,0,Normal,test
+01296.jpg,N,5,0,Normal,test
+01297.jpg,N,3,0,Normal,train
+01298.jpg,N,1,0,Normal,train
+01299.jpg,N,1,0,Normal,train
+01300.jpg,N,3,0,Normal,train
+01301.jpg,N,3,0,Normal,train
+01302.jpg,N,2,0,Normal,train
+01303.jpg,N,2,0,Normal,train
+01304.jpg,N,2,0,Normal,train
+01305.jpg,N,1,0,Normal,train
+01306.jpg,N,4,0,Normal,val
+01307.jpg,N,3,0,Normal,train
+01308.jpg,N,4,0,Normal,val
+01309.jpg,N,1,0,Normal,train
+01310.jpg,N,2,0,Normal,train
+01311.jpg,N,4,0,Normal,val
+01312.jpg,N,4,0,Normal,val
+01313.jpg,N,1,0,Normal,train
+01314.jpg,N,1,0,Normal,train
+01315.jpg,N,5,0,Normal,test
+01316.jpg,N,3,0,Normal,train
+01317.jpg,N,2,0,Normal,train
+01318.jpg,N,4,0,Normal,val
+01319.jpg,N,1,0,Normal,train
+01320.jpg,N,3,0,Normal,train
+01321.jpg,N,5,0,Normal,test
+01322.jpg,N,2,0,Normal,train
+01323.jpg,N,2,0,Normal,train
+01324.jpg,N,4,0,Normal,val
+01325.jpg,N,2,0,Normal,train
+01326.jpg,N,2,0,Normal,train
+01327.jpg,N,4,0,Normal,val
+01328.jpg,N,2,0,Normal,train
+01329.jpg,N,1,0,Normal,train
+01330.jpg,N,4,0,Normal,val
+01331.jpg,N,1,0,Normal,train
+01332.jpg,N,4,0,Normal,val
+01333.jpg,N,2,0,Normal,train
+01334.jpg,N,5,0,Normal,test
+01335.jpg,N,2,0,Normal,train
+01336.jpg,N,4,0,Normal,val
+01337.jpg,N,2,0,Normal,train
+01338.jpg,N,4,0,Normal,val
+01339.jpg,N,5,0,Normal,test
+01340.jpg,N,2,0,Normal,train
+01341.jpg,N,4,0,Normal,val
+01342.jpg,N,4,0,Normal,val
+01343.jpg,N,5,0,Normal,test
+01344.jpg,N,2,0,Normal,train
+01345.jpg,N,3,0,Normal,train
+01346.jpg,N,1,0,Normal,train
+01347.jpg,E,3,1,Erythema,train
+01348.jpg,E,3,1,Erythema,train
+01349.jpg,O,4,2,Oedema,val
+01350.jpg,O,3,2,Oedema,train
+01351.jpg,O,1,2,Oedema,train
+01352.jpg,O,1,2,Oedema,train
+01353.jpg,O,2,2,Oedema,train
+01354.jpg,O,5,2,Oedema,test
+01355.jpg,O,2,2,Oedema,train
+01356.jpg,O,2,2,Oedema,train
+01357.jpg,O,3,2,Oedema,train
+01358.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01359.jpg,N,4,0,Normal,val
+01360.jpg,N,2,0,Normal,train
+01361.jpg,N,5,0,Normal,test
+01362.jpg,N,1,0,Normal,train
+01363.jpg,N,3,0,Normal,train
+01364.jpg,N,2,0,Normal,train
+01365.jpg,N,4,0,Normal,val
+01366.jpg,N,1,0,Normal,train
+01367.jpg,N,1,0,Normal,train
+01368.jpg,N,3,0,Normal,train
+01369.jpg,N,4,0,Normal,val
+01370.jpg,N,5,0,Normal,test
+01371.jpg,N,5,0,Normal,test
+01372.jpg,N,3,0,Normal,train
+01373.jpg,N,5,0,Normal,test
+01374.jpg,N,5,0,Normal,test
+01375.jpg,N,2,0,Normal,train
+01376.jpg,N,2,0,Normal,train
+01377.jpg,N,4,0,Normal,val
+01378.jpg,N,2,0,Normal,train
+01379.jpg,N,1,0,Normal,train
+01380.jpg,N,1,0,Normal,train
+01381.jpg,N,1,0,Normal,train
+01382.jpg,N,3,0,Normal,train
+01383.jpg,N,1,0,Normal,train
+01384.jpg,N,3,0,Normal,train
+01385.jpg,N,4,0,Normal,val
+01386.jpg,N,3,0,Normal,train
+01387.jpg,N,1,0,Normal,train
+01388.jpg,N,1,0,Normal,train
+01389.jpg,N,5,0,Normal,test
+01390.jpg,N,2,0,Normal,train
+01391.jpg,N,2,0,Normal,train
+01392.jpg,N,3,0,Normal,train
+01393.jpg,N,3,0,Normal,train
+01394.jpg,N,5,0,Normal,test
+01395.jpg,N,4,0,Normal,val
+01396.jpg,N,4,0,Normal,val
+01397.jpg,N,3,0,Normal,train
+01398.jpg,N,3,0,Normal,train
+01399.jpg,N,1,0,Normal,train
+01400.jpg,N,1,0,Normal,train
+01401.jpg,N,5,0,Normal,test
+01402.jpg,N,3,0,Normal,train
+01403.jpg,N,1,0,Normal,train
+01404.jpg,N,5,0,Normal,test
+01405.jpg,N,4,0,Normal,val
+01406.jpg,N,4,0,Normal,val
+01407.jpg,N,4,0,Normal,val
+01408.jpg,N,3,0,Normal,train
+01409.jpg,N,3,0,Normal,train
+01410.jpg,N,1,0,Normal,train
+01411.jpg,N,1,0,Normal,train
+01412.jpg,N,1,0,Normal,train
+01413.jpg,N,3,0,Normal,train
+01414.jpg,N,2,0,Normal,train
+01415.jpg,N,3,0,Normal,train
+01416.jpg,N,2,0,Normal,train
+01417.jpg,N,2,0,Normal,train
+01418.jpg,N,4,0,Normal,val
+01419.jpg,N,3,0,Normal,train
+01420.jpg,N,5,0,Normal,test
+01421.jpg,N,4,0,Normal,val
+01422.jpg,N,3,0,Normal,train
+01423.jpg,N,1,0,Normal,train
+01424.jpg,N,2,0,Normal,train
+01425.jpg,N,5,0,Normal,test
+01426.jpg,N,2,0,Normal,train
+01427.jpg,N,1,0,Normal,train
+01428.jpg,N,3,0,Normal,train
+01429.jpg,N,5,0,Normal,test
+01430.jpg,N,4,0,Normal,val
+01431.jpg,N,5,0,Normal,test
+01432.jpg,N,2,0,Normal,train
+01433.jpg,N,4,0,Normal,val
+01434.jpg,N,1,0,Normal,train
+01435.jpg,N,3,0,Normal,train
+01436.jpg,N,2,0,Normal,train
+01437.jpg,N,1,0,Normal,train
+01438.jpg,N,4,0,Normal,val
+01439.jpg,N,5,0,Normal,test
+01440.jpg,N,2,0,Normal,train
+01441.jpg,N,4,0,Normal,val
+01442.jpg,N,3,0,Normal,train
+01443.jpg,N,3,0,Normal,train
+01444.jpg,N,5,0,Normal,test
+01445.jpg,N,2,0,Normal,train
+01446.jpg,N,2,0,Normal,train
+01447.jpg,N,1,0,Normal,train
+01448.jpg,N,2,0,Normal,train
+01449.jpg,N,3,0,Normal,train
+01450.jpg,N,1,0,Normal,train
+01451.jpg,N,5,0,Normal,test
+01452.jpg,N,3,0,Normal,train
+01453.jpg,N,3,0,Normal,train
+01454.jpg,N,4,0,Normal,val
+01455.jpg,N,4,0,Normal,val
+01456.jpg,N,4,0,Normal,val
+01457.jpg,N,1,0,Normal,train
+01458.jpg,N,3,0,Normal,train
+01459.jpg,N,5,0,Normal,test
+01460.jpg,N,1,0,Normal,train
+01461.jpg,N,2,0,Normal,train
+01462.jpg,N,1,0,Normal,train
+01463.jpg,N,1,0,Normal,train
+01464.jpg,N,5,0,Normal,test
+01465.jpg,N,1,0,Normal,train
+01466.jpg,N,3,0,Normal,train
+01467.jpg,N,5,0,Normal,test
+01468.jpg,N,1,0,Normal,train
+01469.jpg,N,2,0,Normal,train
+01470.jpg,N,4,0,Normal,val
+01471.jpg,N,5,0,Normal,test
+01472.jpg,N,3,0,Normal,train
+01473.jpg,N,1,0,Normal,train
+01474.jpg,N,1,0,Normal,train
+01475.jpg,N,3,0,Normal,train
+01476.jpg,N,4,0,Normal,val
+01477.jpg,N,5,0,Normal,test
+01478.jpg,N,2,0,Normal,train
+01479.jpg,N,2,0,Normal,train
+01480.jpg,N,5,0,Normal,test
+01481.jpg,N,3,0,Normal,train
+01482.jpg,N,1,0,Normal,train
+01483.jpg,O,2,2,Oedema,train
+01484.jpg,O,2,2,Oedema,train
+01485.jpg,O,1,2,Oedema,train
+01486.jpg,S,2,6,Stenosis,train
+01487.jpg,S,1,6,Stenosis,train
+01488.jpg,S,3,6,Stenosis,train
+01489.jpg,U>10,2,5,Ulcer >10 mm,train
+01490.jpg,U>10,4,5,Ulcer >10 mm,val
+01491.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01492.jpg,O,1,2,Oedema,train
+01493.jpg,U>10,2,5,Ulcer >10 mm,train
+01494.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01495.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01496.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01497.jpg,N,5,0,Normal,test
+01498.jpg,N,2,0,Normal,train
+01499.jpg,N,4,0,Normal,val
+01500.jpg,N,1,0,Normal,train
+01501.jpg,N,5,0,Normal,test
+01502.jpg,N,3,0,Normal,train
+01503.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01504.jpg,U>10,1,5,Ulcer >10 mm,train
+01505.jpg,N,4,0,Normal,val
+01506.jpg,N,3,0,Normal,train
+01507.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01508.jpg,O,3,2,Oedema,train
+01509.jpg,O,5,2,Oedema,test
+01510.jpg,O,2,2,Oedema,train
+01511.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01512.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01513.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01514.jpg,U>10,4,5,Ulcer >10 mm,val
+01515.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01516.jpg,O,5,2,Oedema,test
+01517.jpg,U>10,1,5,Ulcer >10 mm,train
+01518.jpg,U>10,5,5,Ulcer >10 mm,test
+01519.jpg,O,3,2,Oedema,train
+01520.jpg,U>10,3,5,Ulcer >10 mm,train
+01521.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01522.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01523.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01524.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01525.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01526.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01527.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01528.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01529.jpg,O,1,2,Oedema,train
+01530.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01531.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01532.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01533.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01534.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01535.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01536.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01537.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01538.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01539.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01540.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01541.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01542.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01543.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01544.jpg,O,2,2,Oedema,train
+01545.jpg,U>10,1,5,Ulcer >10 mm,train
+01546.jpg,U>10,1,5,Ulcer >10 mm,train
+01547.jpg,U>10,4,5,Ulcer >10 mm,val
+01548.jpg,U>10,3,5,Ulcer >10 mm,train
+01549.jpg,N,4,0,Normal,val
+01550.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01551.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01552.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01553.jpg,N,1,0,Normal,train
+01554.jpg,E,3,1,Erythema,train
+01555.jpg,E,3,1,Erythema,train
+01556.jpg,N,1,0,Normal,train
+01557.jpg,N,3,0,Normal,train
+01558.jpg,N,5,0,Normal,test
+01559.jpg,N,5,0,Normal,test
+01560.jpg,N,3,0,Normal,train
+01561.jpg,N,3,0,Normal,train
+01562.jpg,N,4,0,Normal,val
+01563.jpg,N,4,0,Normal,val
+01564.jpg,N,2,0,Normal,train
+01565.jpg,N,2,0,Normal,train
+01566.jpg,N,2,0,Normal,train
+01567.jpg,N,4,0,Normal,val
+01568.jpg,N,2,0,Normal,train
+01569.jpg,N,1,0,Normal,train
+01570.jpg,N,4,0,Normal,val
+01571.jpg,N,2,0,Normal,train
+01572.jpg,N,1,0,Normal,train
+01573.jpg,N,1,0,Normal,train
+01574.jpg,N,1,0,Normal,train
+01575.jpg,N,2,0,Normal,train
+01576.jpg,N,3,0,Normal,train
+01577.jpg,N,4,0,Normal,val
+01578.jpg,N,3,0,Normal,train
+01579.jpg,N,5,0,Normal,test
+01580.jpg,E,4,1,Erythema,val
+01581.jpg,E,1,1,Erythema,train
+01582.jpg,E,1,1,Erythema,train
+01583.jpg,E,3,1,Erythema,train
+01584.jpg,E,4,1,Erythema,val
+01585.jpg,E,2,1,Erythema,train
+01586.jpg,E,4,1,Erythema,val
+01587.jpg,E,2,1,Erythema,train
+01588.jpg,E,3,1,Erythema,train
+01589.jpg,E,2,1,Erythema,train
+01590.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01591.jpg,E,5,1,Erythema,test
+01592.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01593.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01594.jpg,U>10,1,5,Ulcer >10 mm,train
+01595.jpg,O,5,2,Oedema,test
+01596.jpg,O,3,2,Oedema,train
+01597.jpg,O,3,2,Oedema,train
+01598.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01599.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01600.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01601.jpg,N,3,0,Normal,train
+01602.jpg,N,1,0,Normal,train
+01603.jpg,N,2,0,Normal,train
+01604.jpg,N,5,0,Normal,test
+01605.jpg,N,2,0,Normal,train
+01606.jpg,N,4,0,Normal,val
+01607.jpg,N,1,0,Normal,train
+01608.jpg,N,4,0,Normal,val
+01609.jpg,N,5,0,Normal,test
+01610.jpg,N,3,0,Normal,train
+01611.jpg,N,2,0,Normal,train
+01612.jpg,N,4,0,Normal,val
+01613.jpg,N,5,0,Normal,test
+01614.jpg,N,4,0,Normal,val
+01615.jpg,N,3,0,Normal,train
+01616.jpg,N,3,0,Normal,train
+01617.jpg,N,5,0,Normal,test
+01618.jpg,N,5,0,Normal,test
+01619.jpg,N,1,0,Normal,train
+01620.jpg,N,2,0,Normal,train
+01621.jpg,N,3,0,Normal,train
+01622.jpg,N,2,0,Normal,train
+01623.jpg,N,4,0,Normal,val
+01624.jpg,N,1,0,Normal,train
+01625.jpg,N,3,0,Normal,train
+01626.jpg,N,4,0,Normal,val
+01627.jpg,N,1,0,Normal,train
+01628.jpg,N,3,0,Normal,train
+01629.jpg,N,2,0,Normal,train
+01630.jpg,N,4,0,Normal,val
+01631.jpg,N,4,0,Normal,val
+01632.jpg,N,3,0,Normal,train
+01633.jpg,N,3,0,Normal,train
+01634.jpg,N,1,0,Normal,train
+01635.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01636.jpg,N,2,0,Normal,train
+01637.jpg,N,2,0,Normal,train
+01638.jpg,U>10,2,5,Ulcer >10 mm,train
+01639.jpg,U>10,3,5,Ulcer >10 mm,train
+01640.jpg,N,2,0,Normal,train
+01641.jpg,N,5,0,Normal,test
+01642.jpg,U>10,4,5,Ulcer >10 mm,val
+01643.jpg,U>10,2,5,Ulcer >10 mm,train
+01644.jpg,U>10,3,5,Ulcer >10 mm,train
+01645.jpg,U>10,2,5,Ulcer >10 mm,train
+01646.jpg,U>10,2,5,Ulcer >10 mm,train
+01647.jpg,U>10,1,5,Ulcer >10 mm,train
+01648.jpg,U>10,4,5,Ulcer >10 mm,val
+01649.jpg,U>10,4,5,Ulcer >10 mm,val
+01650.jpg,U>10,2,5,Ulcer >10 mm,train
+01651.jpg,U>10,1,5,Ulcer >10 mm,train
+01652.jpg,U>10,3,5,Ulcer >10 mm,train
+01653.jpg,U>10,4,5,Ulcer >10 mm,val
+01654.jpg,U>10,4,5,Ulcer >10 mm,val
+01655.jpg,U>10,3,5,Ulcer >10 mm,train
+01656.jpg,U>10,5,5,Ulcer >10 mm,test
+01657.jpg,U>10,3,5,Ulcer >10 mm,train
+01658.jpg,U>10,4,5,Ulcer >10 mm,val
+01659.jpg,U>10,5,5,Ulcer >10 mm,test
+01660.jpg,U>10,1,5,Ulcer >10 mm,train
+01661.jpg,U>10,4,5,Ulcer >10 mm,val
+01662.jpg,U>10,4,5,Ulcer >10 mm,val
+01663.jpg,U>10,1,5,Ulcer >10 mm,train
+01664.jpg,U>10,2,5,Ulcer >10 mm,train
+01665.jpg,U>10,3,5,Ulcer >10 mm,train
+01666.jpg,U>10,5,5,Ulcer >10 mm,test
+01667.jpg,U>10,2,5,Ulcer >10 mm,train
+01668.jpg,U>10,2,5,Ulcer >10 mm,train
+01669.jpg,U>10,3,5,Ulcer >10 mm,train
+01670.jpg,U>10,5,5,Ulcer >10 mm,test
+01671.jpg,U>10,1,5,Ulcer >10 mm,train
+01672.jpg,U>10,1,5,Ulcer >10 mm,train
+01673.jpg,U>10,1,5,Ulcer >10 mm,train
+01674.jpg,U>10,1,5,Ulcer >10 mm,train
+01675.jpg,U>10,3,5,Ulcer >10 mm,train
+01676.jpg,U>10,5,5,Ulcer >10 mm,test
+01677.jpg,U>10,2,5,Ulcer >10 mm,train
+01678.jpg,U>10,1,5,Ulcer >10 mm,train
+01679.jpg,U>10,4,5,Ulcer >10 mm,val
+01680.jpg,U>10,4,5,Ulcer >10 mm,val
+01681.jpg,U>10,4,5,Ulcer >10 mm,val
+01682.jpg,U>10,1,5,Ulcer >10 mm,train
+01683.jpg,U>10,4,5,Ulcer >10 mm,val
+01684.jpg,U>10,2,5,Ulcer >10 mm,train
+01685.jpg,U>10,5,5,Ulcer >10 mm,test
+01686.jpg,U>10,1,5,Ulcer >10 mm,train
+01687.jpg,U>10,5,5,Ulcer >10 mm,test
+01688.jpg,U>10,3,5,Ulcer >10 mm,train
+01689.jpg,U>10,5,5,Ulcer >10 mm,test
+01690.jpg,U>10,1,5,Ulcer >10 mm,train
+01691.jpg,U>10,3,5,Ulcer >10 mm,train
+01692.jpg,U>10,5,5,Ulcer >10 mm,test
+01693.jpg,U>10,2,5,Ulcer >10 mm,train
+01694.jpg,U>10,3,5,Ulcer >10 mm,train
+01695.jpg,U>10,2,5,Ulcer >10 mm,train
+01696.jpg,U>10,1,5,Ulcer >10 mm,train
+01697.jpg,N,4,0,Normal,val
+01698.jpg,N,1,0,Normal,train
+01699.jpg,N,5,0,Normal,test
+01700.jpg,N,4,0,Normal,val
+01701.jpg,N,1,0,Normal,train
+01702.jpg,N,2,0,Normal,train
+01703.jpg,N,1,0,Normal,train
+01704.jpg,N,1,0,Normal,train
+01705.jpg,N,3,0,Normal,train
+01706.jpg,N,2,0,Normal,train
+01707.jpg,N,1,0,Normal,train
+01708.jpg,N,1,0,Normal,train
+01709.jpg,N,3,0,Normal,train
+01710.jpg,N,1,0,Normal,train
+01711.jpg,N,3,0,Normal,train
+01712.jpg,N,1,0,Normal,train
+01713.jpg,N,3,0,Normal,train
+01714.jpg,N,4,0,Normal,val
+01715.jpg,N,2,0,Normal,train
+01716.jpg,N,2,0,Normal,train
+01717.jpg,N,2,0,Normal,train
+01718.jpg,N,2,0,Normal,train
+01719.jpg,N,2,0,Normal,train
+01720.jpg,N,3,0,Normal,train
+01721.jpg,N,2,0,Normal,train
+01722.jpg,N,3,0,Normal,train
+01723.jpg,N,5,0,Normal,test
+01724.jpg,N,3,0,Normal,train
+01725.jpg,N,5,0,Normal,test
+01726.jpg,N,2,0,Normal,train
+01727.jpg,N,4,0,Normal,val
+01728.jpg,N,5,0,Normal,test
+01729.jpg,N,1,0,Normal,train
+01730.jpg,N,4,0,Normal,val
+01731.jpg,N,1,0,Normal,train
+01732.jpg,N,1,0,Normal,train
+01733.jpg,N,3,0,Normal,train
+01734.jpg,N,4,0,Normal,val
+01735.jpg,N,4,0,Normal,val
+01736.jpg,N,1,0,Normal,train
+01737.jpg,N,1,0,Normal,train
+01738.jpg,N,3,0,Normal,train
+01739.jpg,N,4,0,Normal,val
+01740.jpg,N,2,0,Normal,train
+01741.jpg,N,4,0,Normal,val
+01742.jpg,U>10,1,5,Ulcer >10 mm,train
+01743.jpg,U>10,5,5,Ulcer >10 mm,test
+01744.jpg,U>10,1,5,Ulcer >10 mm,train
+01745.jpg,U>10,4,5,Ulcer >10 mm,val
+01746.jpg,U>10,5,5,Ulcer >10 mm,test
+01747.jpg,N,1,0,Normal,train
+01748.jpg,N,1,0,Normal,train
+01749.jpg,N,4,0,Normal,val
+01750.jpg,N,5,0,Normal,test
+01751.jpg,N,1,0,Normal,train
+01752.jpg,N,1,0,Normal,train
+01753.jpg,N,4,0,Normal,val
+01754.jpg,N,5,0,Normal,test
+01755.jpg,N,4,0,Normal,val
+01756.jpg,N,4,0,Normal,val
+01757.jpg,N,2,0,Normal,train
+01758.jpg,N,2,0,Normal,train
+01759.jpg,N,3,0,Normal,train
+01760.jpg,N,5,0,Normal,test
+01761.jpg,N,3,0,Normal,train
+01762.jpg,N,3,0,Normal,train
+01763.jpg,N,4,0,Normal,val
+01764.jpg,N,5,0,Normal,test
+01765.jpg,N,2,0,Normal,train
+01766.jpg,N,1,0,Normal,train
+01767.jpg,N,5,0,Normal,test
+01768.jpg,N,3,0,Normal,train
+01769.jpg,N,3,0,Normal,train
+01770.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01771.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01772.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01773.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01774.jpg,N,5,0,Normal,test
+01775.jpg,N,4,0,Normal,val
+01776.jpg,N,1,0,Normal,train
+01777.jpg,N,1,0,Normal,train
+01778.jpg,N,5,0,Normal,test
+01779.jpg,N,5,0,Normal,test
+01780.jpg,N,2,0,Normal,train
+01781.jpg,N,1,0,Normal,train
+01782.jpg,N,5,0,Normal,test
+01783.jpg,N,3,0,Normal,train
+01784.jpg,N,5,0,Normal,test
+01785.jpg,N,4,0,Normal,val
+01786.jpg,N,2,0,Normal,train
+01787.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01788.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01789.jpg,N,5,0,Normal,test
+01790.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01791.jpg,N,3,0,Normal,train
+01792.jpg,N,1,0,Normal,train
+01793.jpg,N,2,0,Normal,train
+01794.jpg,N,3,0,Normal,train
+01795.jpg,N,4,0,Normal,val
+01796.jpg,N,5,0,Normal,test
+01797.jpg,N,4,0,Normal,val
+01798.jpg,N,5,0,Normal,test
+01799.jpg,N,3,0,Normal,train
+01800.jpg,N,5,0,Normal,test
+01801.jpg,N,1,0,Normal,train
+01802.jpg,N,2,0,Normal,train
+01803.jpg,N,5,0,Normal,test
+01804.jpg,AU,5,3,Aphthoid Ulcer,test
+01805.jpg,AU,4,3,Aphthoid Ulcer,val
+01806.jpg,N,4,0,Normal,val
+01807.jpg,N,1,0,Normal,train
+01808.jpg,N,3,0,Normal,train
+01809.jpg,N,5,0,Normal,test
+01810.jpg,N,4,0,Normal,val
+01811.jpg,N,2,0,Normal,train
+01812.jpg,N,2,0,Normal,train
+01813.jpg,N,4,0,Normal,val
+01814.jpg,N,4,0,Normal,val
+01815.jpg,N,2,0,Normal,train
+01816.jpg,N,2,0,Normal,train
+01817.jpg,N,2,0,Normal,train
+01818.jpg,N,4,0,Normal,val
+01819.jpg,N,2,0,Normal,train
+01820.jpg,N,4,0,Normal,val
+01821.jpg,N,2,0,Normal,train
+01822.jpg,N,3,0,Normal,train
+01823.jpg,N,3,0,Normal,train
+01824.jpg,N,2,0,Normal,train
+01825.jpg,N,2,0,Normal,train
+01826.jpg,N,2,0,Normal,train
+01827.jpg,U>10,5,5,Ulcer >10 mm,test
+01828.jpg,N,1,0,Normal,train
+01829.jpg,N,5,0,Normal,test
+01830.jpg,N,1,0,Normal,train
+01831.jpg,N,1,0,Normal,train
+01832.jpg,N,1,0,Normal,train
+01833.jpg,N,4,0,Normal,val
+01834.jpg,N,3,0,Normal,train
+01835.jpg,N,5,0,Normal,test
+01836.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01837.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01838.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01839.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01840.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01841.jpg,N,4,0,Normal,val
+01842.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01843.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01844.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01845.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01846.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01847.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01848.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01849.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01850.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01851.jpg,AU,4,3,Aphthoid Ulcer,val
+01852.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01853.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01854.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01855.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01856.jpg,N,3,0,Normal,train
+01857.jpg,N,1,0,Normal,train
+01858.jpg,N,1,0,Normal,train
+01859.jpg,N,1,0,Normal,train
+01860.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01861.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01862.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01863.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01864.jpg,U>10,3,5,Ulcer >10 mm,train
+01865.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01866.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01867.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01868.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01869.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01870.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01871.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01872.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01873.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01874.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01875.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01876.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01877.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01878.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01879.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01880.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01881.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01882.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01883.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01884.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01885.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01886.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01887.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01888.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+01889.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01890.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01891.jpg,AU,3,3,Aphthoid Ulcer,train
+01892.jpg,AU,2,3,Aphthoid Ulcer,train
+01893.jpg,AU,5,3,Aphthoid Ulcer,test
+01894.jpg,AU,2,3,Aphthoid Ulcer,train
+01895.jpg,N,5,0,Normal,test
+01896.jpg,AU,5,3,Aphthoid Ulcer,test
+01897.jpg,AU,2,3,Aphthoid Ulcer,train
+01898.jpg,AU,3,3,Aphthoid Ulcer,train
+01899.jpg,N,2,0,Normal,train
+01900.jpg,AU,4,3,Aphthoid Ulcer,val
+01901.jpg,AU,2,3,Aphthoid Ulcer,train
+01902.jpg,AU,4,3,Aphthoid Ulcer,val
+01903.jpg,N,4,0,Normal,val
+01904.jpg,N,4,0,Normal,val
+01905.jpg,N,1,0,Normal,train
+01906.jpg,N,5,0,Normal,test
+01907.jpg,N,2,0,Normal,train
+01908.jpg,N,5,0,Normal,test
+01909.jpg,N,5,0,Normal,test
+01910.jpg,N,5,0,Normal,test
+01911.jpg,N,5,0,Normal,test
+01912.jpg,AU,4,3,Aphthoid Ulcer,val
+01913.jpg,N,4,0,Normal,val
+01914.jpg,N,1,0,Normal,train
+01915.jpg,N,2,0,Normal,train
+01916.jpg,N,4,0,Normal,val
+01917.jpg,AU,1,3,Aphthoid Ulcer,train
+01918.jpg,O,1,2,Oedema,train
+01919.jpg,O,5,2,Oedema,test
+01920.jpg,O,4,2,Oedema,val
+01921.jpg,O,3,2,Oedema,train
+01922.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01923.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01924.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+01925.jpg,E,3,1,Erythema,train
+01926.jpg,E,2,1,Erythema,train
+01927.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+01928.jpg,AU,3,3,Aphthoid Ulcer,train
+01929.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+01930.jpg,N,3,0,Normal,train
+01931.jpg,N,3,0,Normal,train
+01932.jpg,N,4,0,Normal,val
+01933.jpg,N,3,0,Normal,train
+01934.jpg,N,5,0,Normal,test
+01935.jpg,N,4,0,Normal,val
+01936.jpg,E,5,1,Erythema,test
+01937.jpg,N,4,0,Normal,val
+01938.jpg,N,5,0,Normal,test
+01939.jpg,N,3,0,Normal,train
+01940.jpg,N,3,0,Normal,train
+01941.jpg,N,5,0,Normal,test
+01942.jpg,N,3,0,Normal,train
+01943.jpg,N,1,0,Normal,train
+01944.jpg,N,5,0,Normal,test
+01945.jpg,N,3,0,Normal,train
+01946.jpg,N,5,0,Normal,test
+01947.jpg,N,1,0,Normal,train
+01948.jpg,N,5,0,Normal,test
+01949.jpg,N,3,0,Normal,train
+01950.jpg,N,3,0,Normal,train
+01951.jpg,N,5,0,Normal,test
+01952.jpg,N,5,0,Normal,test
+01953.jpg,N,2,0,Normal,train
+01954.jpg,N,4,0,Normal,val
+01955.jpg,N,4,0,Normal,val
+01956.jpg,N,1,0,Normal,train
+01957.jpg,N,3,0,Normal,train
+01958.jpg,N,5,0,Normal,test
+01959.jpg,N,1,0,Normal,train
+01960.jpg,N,1,0,Normal,train
+01961.jpg,N,2,0,Normal,train
+01962.jpg,N,2,0,Normal,train
+01963.jpg,N,3,0,Normal,train
+01964.jpg,N,3,0,Normal,train
+01965.jpg,N,3,0,Normal,train
+01966.jpg,N,1,0,Normal,train
+01967.jpg,N,1,0,Normal,train
+01968.jpg,N,5,0,Normal,test
+01969.jpg,N,5,0,Normal,test
+01970.jpg,N,5,0,Normal,test
+01971.jpg,N,3,0,Normal,train
+01972.jpg,N,1,0,Normal,train
+01973.jpg,N,1,0,Normal,train
+01974.jpg,N,1,0,Normal,train
+01975.jpg,N,2,0,Normal,train
+01976.jpg,N,1,0,Normal,train
+01977.jpg,N,2,0,Normal,train
+01978.jpg,N,5,0,Normal,test
+01979.jpg,N,4,0,Normal,val
+01980.jpg,N,5,0,Normal,test
+01981.jpg,N,5,0,Normal,test
+01982.jpg,N,2,0,Normal,train
+01983.jpg,N,4,0,Normal,val
+01984.jpg,N,3,0,Normal,train
+01985.jpg,N,2,0,Normal,train
+01986.jpg,N,5,0,Normal,test
+01987.jpg,N,1,0,Normal,train
+01988.jpg,N,4,0,Normal,val
+01989.jpg,N,5,0,Normal,test
+01990.jpg,N,5,0,Normal,test
+01991.jpg,N,3,0,Normal,train
+01992.jpg,N,2,0,Normal,train
+01993.jpg,N,5,0,Normal,test
+01994.jpg,N,4,0,Normal,val
+01995.jpg,N,2,0,Normal,train
+01996.jpg,AU,5,3,Aphthoid Ulcer,test
+01997.jpg,N,1,0,Normal,train
+01998.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+01999.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02000.jpg,O,2,2,Oedema,train
+02001.jpg,U>10,5,5,Ulcer >10 mm,test
+02002.jpg,O,1,2,Oedema,train
+02003.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02004.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02005.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02006.jpg,U>10,2,5,Ulcer >10 mm,train
+02007.jpg,U>10,5,5,Ulcer >10 mm,test
+02008.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02009.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02010.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02011.jpg,U>10,5,5,Ulcer >10 mm,test
+02012.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02013.jpg,U>10,1,5,Ulcer >10 mm,train
+02014.jpg,U>10,1,5,Ulcer >10 mm,train
+02015.jpg,U>10,3,5,Ulcer >10 mm,train
+02016.jpg,U>10,4,5,Ulcer >10 mm,val
+02017.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02018.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02019.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02020.jpg,AU,5,3,Aphthoid Ulcer,test
+02021.jpg,AU,2,3,Aphthoid Ulcer,train
+02022.jpg,AU,4,3,Aphthoid Ulcer,val
+02023.jpg,AU,5,3,Aphthoid Ulcer,test
+02024.jpg,E,4,1,Erythema,val
+02025.jpg,AU,5,3,Aphthoid Ulcer,test
+02026.jpg,AU,2,3,Aphthoid Ulcer,train
+02027.jpg,AU,5,3,Aphthoid Ulcer,test
+02028.jpg,AU,4,3,Aphthoid Ulcer,val
+02029.jpg,AU,4,3,Aphthoid Ulcer,val
+02030.jpg,AU,4,3,Aphthoid Ulcer,val
+02031.jpg,AU,5,3,Aphthoid Ulcer,test
+02032.jpg,AU,4,3,Aphthoid Ulcer,val
+02033.jpg,AU,2,3,Aphthoid Ulcer,train
+02034.jpg,AU,1,3,Aphthoid Ulcer,train
+02035.jpg,AU,5,3,Aphthoid Ulcer,test
+02036.jpg,AU,2,3,Aphthoid Ulcer,train
+02037.jpg,AU,3,3,Aphthoid Ulcer,train
+02038.jpg,AU,1,3,Aphthoid Ulcer,train
+02039.jpg,AU,2,3,Aphthoid Ulcer,train
+02040.jpg,AU,2,3,Aphthoid Ulcer,train
+02041.jpg,AU,4,3,Aphthoid Ulcer,val
+02042.jpg,AU,4,3,Aphthoid Ulcer,val
+02043.jpg,AU,2,3,Aphthoid Ulcer,train
+02044.jpg,AU,1,3,Aphthoid Ulcer,train
+02045.jpg,AU,4,3,Aphthoid Ulcer,val
+02046.jpg,AU,4,3,Aphthoid Ulcer,val
+02047.jpg,AU,1,3,Aphthoid Ulcer,train
+02048.jpg,AU,2,3,Aphthoid Ulcer,train
+02049.jpg,AU,2,3,Aphthoid Ulcer,train
+02050.jpg,AU,1,3,Aphthoid Ulcer,train
+02051.jpg,AU,2,3,Aphthoid Ulcer,train
+02052.jpg,AU,2,3,Aphthoid Ulcer,train
+02053.jpg,AU,4,3,Aphthoid Ulcer,val
+02054.jpg,AU,2,3,Aphthoid Ulcer,train
+02055.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02056.jpg,AU,1,3,Aphthoid Ulcer,train
+02057.jpg,AU,4,3,Aphthoid Ulcer,val
+02058.jpg,AU,3,3,Aphthoid Ulcer,train
+02059.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02060.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02061.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02062.jpg,AU,1,3,Aphthoid Ulcer,train
+02063.jpg,AU,2,3,Aphthoid Ulcer,train
+02064.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02065.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02066.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02067.jpg,AU,5,3,Aphthoid Ulcer,test
+02068.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02069.jpg,AU,4,3,Aphthoid Ulcer,val
+02070.jpg,AU,5,3,Aphthoid Ulcer,test
+02071.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02072.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02073.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02074.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02075.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02076.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02077.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02078.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02079.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02080.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02081.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02082.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02083.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02084.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02085.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02086.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02087.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02088.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02089.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02090.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02091.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02092.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02093.jpg,O,4,2,Oedema,val
+02094.jpg,O,2,2,Oedema,train
+02095.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02096.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02097.jpg,AU,1,3,Aphthoid Ulcer,train
+02098.jpg,AU,4,3,Aphthoid Ulcer,val
+02099.jpg,AU,1,3,Aphthoid Ulcer,train
+02100.jpg,AU,4,3,Aphthoid Ulcer,val
+02101.jpg,E,2,1,Erythema,train
+02102.jpg,N,3,0,Normal,train
+02103.jpg,N,5,0,Normal,test
+02104.jpg,N,3,0,Normal,train
+02105.jpg,N,2,0,Normal,train
+02106.jpg,N,2,0,Normal,train
+02107.jpg,N,1,0,Normal,train
+02108.jpg,N,5,0,Normal,test
+02109.jpg,N,4,0,Normal,val
+02110.jpg,E,5,1,Erythema,test
+02111.jpg,E,2,1,Erythema,train
+02112.jpg,N,3,0,Normal,train
+02113.jpg,E,4,1,Erythema,val
+02114.jpg,E,5,1,Erythema,test
+02115.jpg,E,1,1,Erythema,train
+02116.jpg,E,4,1,Erythema,val
+02117.jpg,E,3,1,Erythema,train
+02118.jpg,N,2,0,Normal,train
+02119.jpg,E,1,1,Erythema,train
+02120.jpg,E,4,1,Erythema,val
+02121.jpg,E,3,1,Erythema,train
+02122.jpg,N,3,0,Normal,train
+02123.jpg,N,1,0,Normal,train
+02124.jpg,O,3,2,Oedema,train
+02125.jpg,N,2,0,Normal,train
+02126.jpg,N,2,0,Normal,train
+02127.jpg,N,2,0,Normal,train
+02128.jpg,N,2,0,Normal,train
+02129.jpg,N,2,0,Normal,train
+02130.jpg,N,1,0,Normal,train
+02131.jpg,N,3,0,Normal,train
+02132.jpg,N,2,0,Normal,train
+02133.jpg,N,4,0,Normal,val
+02134.jpg,N,2,0,Normal,train
+02135.jpg,N,5,0,Normal,test
+02136.jpg,N,3,0,Normal,train
+02137.jpg,N,5,0,Normal,test
+02138.jpg,N,5,0,Normal,test
+02139.jpg,N,1,0,Normal,train
+02140.jpg,N,5,0,Normal,test
+02141.jpg,N,1,0,Normal,train
+02142.jpg,N,5,0,Normal,test
+02143.jpg,N,5,0,Normal,test
+02144.jpg,N,3,0,Normal,train
+02145.jpg,N,3,0,Normal,train
+02146.jpg,N,5,0,Normal,test
+02147.jpg,N,3,0,Normal,train
+02148.jpg,N,3,0,Normal,train
+02149.jpg,N,1,0,Normal,train
+02150.jpg,N,1,0,Normal,train
+02151.jpg,N,3,0,Normal,train
+02152.jpg,N,5,0,Normal,test
+02153.jpg,N,3,0,Normal,train
+02154.jpg,N,1,0,Normal,train
+02155.jpg,N,3,0,Normal,train
+02156.jpg,N,1,0,Normal,train
+02157.jpg,N,1,0,Normal,train
+02158.jpg,N,3,0,Normal,train
+02159.jpg,N,4,0,Normal,val
+02160.jpg,N,1,0,Normal,train
+02161.jpg,N,4,0,Normal,val
+02162.jpg,N,5,0,Normal,test
+02163.jpg,N,1,0,Normal,train
+02164.jpg,N,5,0,Normal,test
+02165.jpg,N,4,0,Normal,val
+02166.jpg,N,1,0,Normal,train
+02167.jpg,N,3,0,Normal,train
+02168.jpg,N,1,0,Normal,train
+02169.jpg,N,3,0,Normal,train
+02170.jpg,N,3,0,Normal,train
+02171.jpg,N,1,0,Normal,train
+02172.jpg,N,2,0,Normal,train
+02173.jpg,N,3,0,Normal,train
+02174.jpg,N,3,0,Normal,train
+02175.jpg,N,3,0,Normal,train
+02176.jpg,N,4,0,Normal,val
+02177.jpg,N,4,0,Normal,val
+02178.jpg,N,1,0,Normal,train
+02179.jpg,N,2,0,Normal,train
+02180.jpg,N,3,0,Normal,train
+02181.jpg,N,3,0,Normal,train
+02182.jpg,N,1,0,Normal,train
+02183.jpg,N,4,0,Normal,val
+02184.jpg,N,5,0,Normal,test
+02185.jpg,N,5,0,Normal,test
+02186.jpg,N,3,0,Normal,train
+02187.jpg,N,3,0,Normal,train
+02188.jpg,N,1,0,Normal,train
+02189.jpg,N,3,0,Normal,train
+02190.jpg,N,5,0,Normal,test
+02191.jpg,N,4,0,Normal,val
+02192.jpg,N,1,0,Normal,train
+02193.jpg,N,5,0,Normal,test
+02194.jpg,N,4,0,Normal,val
+02195.jpg,N,5,0,Normal,test
+02196.jpg,N,4,0,Normal,val
+02197.jpg,N,1,0,Normal,train
+02198.jpg,N,3,0,Normal,train
+02199.jpg,N,4,0,Normal,val
+02200.jpg,N,2,0,Normal,train
+02201.jpg,N,4,0,Normal,val
+02202.jpg,N,4,0,Normal,val
+02203.jpg,N,5,0,Normal,test
+02204.jpg,N,3,0,Normal,train
+02205.jpg,N,4,0,Normal,val
+02206.jpg,N,3,0,Normal,train
+02207.jpg,N,2,0,Normal,train
+02208.jpg,N,4,0,Normal,val
+02209.jpg,N,2,0,Normal,train
+02210.jpg,N,5,0,Normal,test
+02211.jpg,N,5,0,Normal,test
+02212.jpg,N,4,0,Normal,val
+02213.jpg,N,2,0,Normal,train
+02214.jpg,N,4,0,Normal,val
+02215.jpg,N,5,0,Normal,test
+02216.jpg,N,3,0,Normal,train
+02217.jpg,N,1,0,Normal,train
+02218.jpg,N,3,0,Normal,train
+02219.jpg,N,5,0,Normal,test
+02220.jpg,N,5,0,Normal,test
+02221.jpg,N,5,0,Normal,test
+02222.jpg,N,1,0,Normal,train
+02223.jpg,N,2,0,Normal,train
+02224.jpg,N,4,0,Normal,val
+02225.jpg,N,4,0,Normal,val
+02226.jpg,N,5,0,Normal,test
+02227.jpg,N,3,0,Normal,train
+02228.jpg,N,3,0,Normal,train
+02229.jpg,N,5,0,Normal,test
+02230.jpg,N,4,0,Normal,val
+02231.jpg,N,4,0,Normal,val
+02232.jpg,N,1,0,Normal,train
+02233.jpg,N,5,0,Normal,test
+02234.jpg,N,3,0,Normal,train
+02235.jpg,N,3,0,Normal,train
+02236.jpg,N,2,0,Normal,train
+02237.jpg,N,2,0,Normal,train
+02238.jpg,N,5,0,Normal,test
+02239.jpg,N,2,0,Normal,train
+02240.jpg,N,5,0,Normal,test
+02241.jpg,N,2,0,Normal,train
+02242.jpg,N,1,0,Normal,train
+02243.jpg,N,3,0,Normal,train
+02244.jpg,N,5,0,Normal,test
+02245.jpg,N,3,0,Normal,train
+02246.jpg,N,5,0,Normal,test
+02247.jpg,N,2,0,Normal,train
+02248.jpg,N,2,0,Normal,train
+02249.jpg,N,2,0,Normal,train
+02250.jpg,N,2,0,Normal,train
+02251.jpg,N,2,0,Normal,train
+02252.jpg,N,5,0,Normal,test
+02253.jpg,N,4,0,Normal,val
+02254.jpg,N,3,0,Normal,train
+02255.jpg,N,2,0,Normal,train
+02256.jpg,N,1,0,Normal,train
+02257.jpg,N,1,0,Normal,train
+02258.jpg,N,5,0,Normal,test
+02259.jpg,N,5,0,Normal,test
+02260.jpg,N,1,0,Normal,train
+02261.jpg,N,2,0,Normal,train
+02262.jpg,N,5,0,Normal,test
+02263.jpg,N,4,0,Normal,val
+02264.jpg,N,3,0,Normal,train
+02265.jpg,N,5,0,Normal,test
+02266.jpg,N,4,0,Normal,val
+02267.jpg,N,2,0,Normal,train
+02268.jpg,N,2,0,Normal,train
+02269.jpg,N,5,0,Normal,test
+02270.jpg,N,5,0,Normal,test
+02271.jpg,N,3,0,Normal,train
+02272.jpg,N,1,0,Normal,train
+02273.jpg,N,3,0,Normal,train
+02274.jpg,N,1,0,Normal,train
+02275.jpg,N,2,0,Normal,train
+02276.jpg,N,5,0,Normal,test
+02277.jpg,N,2,0,Normal,train
+02278.jpg,N,4,0,Normal,val
+02279.jpg,N,4,0,Normal,val
+02280.jpg,N,4,0,Normal,val
+02281.jpg,N,2,0,Normal,train
+02282.jpg,N,3,0,Normal,train
+02283.jpg,N,1,0,Normal,train
+02284.jpg,N,4,0,Normal,val
+02285.jpg,N,3,0,Normal,train
+02286.jpg,N,2,0,Normal,train
+02287.jpg,N,2,0,Normal,train
+02288.jpg,N,2,0,Normal,train
+02289.jpg,N,4,0,Normal,val
+02290.jpg,N,1,0,Normal,train
+02291.jpg,N,5,0,Normal,test
+02292.jpg,N,5,0,Normal,test
+02293.jpg,N,4,0,Normal,val
+02294.jpg,N,4,0,Normal,val
+02295.jpg,N,5,0,Normal,test
+02296.jpg,N,2,0,Normal,train
+02297.jpg,N,3,0,Normal,train
+02298.jpg,N,5,0,Normal,test
+02299.jpg,N,1,0,Normal,train
+02300.jpg,N,2,0,Normal,train
+02301.jpg,N,5,0,Normal,test
+02302.jpg,N,3,0,Normal,train
+02303.jpg,N,1,0,Normal,train
+02304.jpg,N,1,0,Normal,train
+02305.jpg,N,1,0,Normal,train
+02306.jpg,N,3,0,Normal,train
+02307.jpg,N,1,0,Normal,train
+02308.jpg,N,2,0,Normal,train
+02309.jpg,N,5,0,Normal,test
+02310.jpg,N,5,0,Normal,test
+02311.jpg,N,4,0,Normal,val
+02312.jpg,N,1,0,Normal,train
+02313.jpg,N,2,0,Normal,train
+02314.jpg,N,2,0,Normal,train
+02315.jpg,N,4,0,Normal,val
+02316.jpg,N,5,0,Normal,test
+02317.jpg,N,3,0,Normal,train
+02318.jpg,N,5,0,Normal,test
+02319.jpg,N,3,0,Normal,train
+02320.jpg,N,2,0,Normal,train
+02321.jpg,N,3,0,Normal,train
+02322.jpg,N,1,0,Normal,train
+02323.jpg,N,1,0,Normal,train
+02324.jpg,N,4,0,Normal,val
+02325.jpg,N,5,0,Normal,test
+02326.jpg,N,2,0,Normal,train
+02327.jpg,N,4,0,Normal,val
+02328.jpg,N,4,0,Normal,val
+02329.jpg,N,4,0,Normal,val
+02330.jpg,N,4,0,Normal,val
+02331.jpg,N,1,0,Normal,train
+02332.jpg,N,1,0,Normal,train
+02333.jpg,N,1,0,Normal,train
+02334.jpg,N,2,0,Normal,train
+02335.jpg,N,1,0,Normal,train
+02336.jpg,N,1,0,Normal,train
+02337.jpg,N,4,0,Normal,val
+02338.jpg,N,4,0,Normal,val
+02339.jpg,N,4,0,Normal,val
+02340.jpg,N,2,0,Normal,train
+02341.jpg,N,2,0,Normal,train
+02342.jpg,N,5,0,Normal,test
+02343.jpg,N,1,0,Normal,train
+02344.jpg,N,5,0,Normal,test
+02345.jpg,N,3,0,Normal,train
+02346.jpg,N,4,0,Normal,val
+02347.jpg,N,1,0,Normal,train
+02348.jpg,N,2,0,Normal,train
+02349.jpg,N,4,0,Normal,val
+02350.jpg,N,4,0,Normal,val
+02351.jpg,N,5,0,Normal,test
+02352.jpg,N,3,0,Normal,train
+02353.jpg,N,5,0,Normal,test
+02354.jpg,N,5,0,Normal,test
+02355.jpg,N,1,0,Normal,train
+02356.jpg,N,4,0,Normal,val
+02357.jpg,N,3,0,Normal,train
+02358.jpg,N,2,0,Normal,train
+02359.jpg,N,3,0,Normal,train
+02360.jpg,N,3,0,Normal,train
+02361.jpg,N,5,0,Normal,test
+02362.jpg,N,1,0,Normal,train
+02363.jpg,N,1,0,Normal,train
+02364.jpg,N,2,0,Normal,train
+02365.jpg,N,2,0,Normal,train
+02366.jpg,N,1,0,Normal,train
+02367.jpg,N,1,0,Normal,train
+02368.jpg,N,2,0,Normal,train
+02369.jpg,N,3,0,Normal,train
+02370.jpg,N,5,0,Normal,test
+02371.jpg,N,4,0,Normal,val
+02372.jpg,N,1,0,Normal,train
+02373.jpg,N,1,0,Normal,train
+02374.jpg,N,5,0,Normal,test
+02375.jpg,N,4,0,Normal,val
+02376.jpg,N,2,0,Normal,train
+02377.jpg,N,3,0,Normal,train
+02378.jpg,N,5,0,Normal,test
+02379.jpg,N,1,0,Normal,train
+02380.jpg,N,2,0,Normal,train
+02381.jpg,N,4,0,Normal,val
+02382.jpg,N,2,0,Normal,train
+02383.jpg,N,2,0,Normal,train
+02384.jpg,N,1,0,Normal,train
+02385.jpg,N,1,0,Normal,train
+02386.jpg,N,3,0,Normal,train
+02387.jpg,N,4,0,Normal,val
+02388.jpg,N,1,0,Normal,train
+02389.jpg,N,5,0,Normal,test
+02390.jpg,N,1,0,Normal,train
+02391.jpg,N,5,0,Normal,test
+02392.jpg,N,1,0,Normal,train
+02393.jpg,N,4,0,Normal,val
+02394.jpg,N,5,0,Normal,test
+02395.jpg,N,4,0,Normal,val
+02396.jpg,N,1,0,Normal,train
+02397.jpg,N,1,0,Normal,train
+02398.jpg,N,3,0,Normal,train
+02399.jpg,N,2,0,Normal,train
+02400.jpg,N,2,0,Normal,train
+02401.jpg,N,4,0,Normal,val
+02402.jpg,N,1,0,Normal,train
+02403.jpg,N,4,0,Normal,val
+02404.jpg,N,2,0,Normal,train
+02405.jpg,N,5,0,Normal,test
+02406.jpg,N,1,0,Normal,train
+02407.jpg,N,1,0,Normal,train
+02408.jpg,N,3,0,Normal,train
+02409.jpg,N,3,0,Normal,train
+02410.jpg,N,1,0,Normal,train
+02411.jpg,N,4,0,Normal,val
+02412.jpg,N,5,0,Normal,test
+02413.jpg,N,4,0,Normal,val
+02414.jpg,N,2,0,Normal,train
+02415.jpg,N,1,0,Normal,train
+02416.jpg,N,5,0,Normal,test
+02417.jpg,N,2,0,Normal,train
+02418.jpg,N,5,0,Normal,test
+02419.jpg,N,3,0,Normal,train
+02420.jpg,N,4,0,Normal,val
+02421.jpg,N,3,0,Normal,train
+02422.jpg,N,2,0,Normal,train
+02423.jpg,N,1,0,Normal,train
+02424.jpg,N,5,0,Normal,test
+02425.jpg,N,3,0,Normal,train
+02426.jpg,N,5,0,Normal,test
+02427.jpg,N,4,0,Normal,val
+02428.jpg,N,3,0,Normal,train
+02429.jpg,N,5,0,Normal,test
+02430.jpg,N,1,0,Normal,train
+02431.jpg,N,2,0,Normal,train
+02432.jpg,N,2,0,Normal,train
+02433.jpg,N,3,0,Normal,train
+02434.jpg,N,1,0,Normal,train
+02435.jpg,N,1,0,Normal,train
+02436.jpg,N,5,0,Normal,test
+02437.jpg,N,4,0,Normal,val
+02438.jpg,N,1,0,Normal,train
+02439.jpg,N,5,0,Normal,test
+02440.jpg,N,4,0,Normal,val
+02441.jpg,N,2,0,Normal,train
+02442.jpg,N,2,0,Normal,train
+02443.jpg,N,5,0,Normal,test
+02444.jpg,N,5,0,Normal,test
+02445.jpg,N,2,0,Normal,train
+02446.jpg,N,1,0,Normal,train
+02447.jpg,N,3,0,Normal,train
+02448.jpg,N,4,0,Normal,val
+02449.jpg,N,3,0,Normal,train
+02450.jpg,N,1,0,Normal,train
+02451.jpg,N,3,0,Normal,train
+02452.jpg,N,3,0,Normal,train
+02453.jpg,N,4,0,Normal,val
+02454.jpg,N,3,0,Normal,train
+02455.jpg,N,2,0,Normal,train
+02456.jpg,O,4,2,Oedema,val
+02457.jpg,O,1,2,Oedema,train
+02458.jpg,O,1,2,Oedema,train
+02459.jpg,O,2,2,Oedema,train
+02460.jpg,O,2,2,Oedema,train
+02461.jpg,O,1,2,Oedema,train
+02462.jpg,O,1,2,Oedema,train
+02463.jpg,E,5,1,Erythema,test
+02464.jpg,E,2,1,Erythema,train
+02465.jpg,N,5,0,Normal,test
+02466.jpg,N,2,0,Normal,train
+02467.jpg,E,3,1,Erythema,train
+02468.jpg,E,5,1,Erythema,test
+02469.jpg,E,4,1,Erythema,val
+02470.jpg,N,1,0,Normal,train
+02471.jpg,N,2,0,Normal,train
+02472.jpg,E,5,1,Erythema,test
+02473.jpg,E,1,1,Erythema,train
+02474.jpg,N,5,0,Normal,test
+02475.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02476.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02477.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02478.jpg,E,2,1,Erythema,train
+02479.jpg,E,5,1,Erythema,test
+02480.jpg,N,2,0,Normal,train
+02481.jpg,N,1,0,Normal,train
+02482.jpg,E,1,1,Erythema,train
+02483.jpg,E,3,1,Erythema,train
+02484.jpg,N,3,0,Normal,train
+02485.jpg,N,4,0,Normal,val
+02486.jpg,N,3,0,Normal,train
+02487.jpg,N,3,0,Normal,train
+02488.jpg,N,3,0,Normal,train
+02489.jpg,N,4,0,Normal,val
+02490.jpg,N,5,0,Normal,test
+02491.jpg,E,3,1,Erythema,train
+02492.jpg,E,1,1,Erythema,train
+02493.jpg,N,4,0,Normal,val
+02494.jpg,N,5,0,Normal,test
+02495.jpg,N,3,0,Normal,train
+02496.jpg,N,5,0,Normal,test
+02497.jpg,N,4,0,Normal,val
+02498.jpg,N,1,0,Normal,train
+02499.jpg,N,1,0,Normal,train
+02500.jpg,N,3,0,Normal,train
+02501.jpg,N,4,0,Normal,val
+02502.jpg,N,4,0,Normal,val
+02503.jpg,N,3,0,Normal,train
+02504.jpg,N,1,0,Normal,train
+02505.jpg,N,5,0,Normal,test
+02506.jpg,N,5,0,Normal,test
+02507.jpg,N,4,0,Normal,val
+02508.jpg,N,2,0,Normal,train
+02509.jpg,N,5,0,Normal,test
+02510.jpg,N,4,0,Normal,val
+02511.jpg,N,5,0,Normal,test
+02512.jpg,N,2,0,Normal,train
+02513.jpg,N,3,0,Normal,train
+02514.jpg,N,3,0,Normal,train
+02515.jpg,N,1,0,Normal,train
+02516.jpg,N,3,0,Normal,train
+02517.jpg,N,4,0,Normal,val
+02518.jpg,N,4,0,Normal,val
+02519.jpg,N,3,0,Normal,train
+02520.jpg,N,2,0,Normal,train
+02521.jpg,N,4,0,Normal,val
+02522.jpg,N,1,0,Normal,train
+02523.jpg,N,4,0,Normal,val
+02524.jpg,N,4,0,Normal,val
+02525.jpg,N,2,0,Normal,train
+02526.jpg,N,4,0,Normal,val
+02527.jpg,N,1,0,Normal,train
+02528.jpg,N,2,0,Normal,train
+02529.jpg,N,3,0,Normal,train
+02530.jpg,N,5,0,Normal,test
+02531.jpg,N,4,0,Normal,val
+02532.jpg,N,5,0,Normal,test
+02533.jpg,N,3,0,Normal,train
+02534.jpg,N,5,0,Normal,test
+02535.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02536.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02537.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02538.jpg,O,1,2,Oedema,train
+02539.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02540.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02541.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02542.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02543.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02544.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02545.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02546.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02547.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02548.jpg,U>10,5,5,Ulcer >10 mm,test
+02549.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02550.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02551.jpg,U>10,2,5,Ulcer >10 mm,train
+02552.jpg,U>10,5,5,Ulcer >10 mm,test
+02553.jpg,U>10,2,5,Ulcer >10 mm,train
+02554.jpg,U>10,5,5,Ulcer >10 mm,test
+02555.jpg,U>10,1,5,Ulcer >10 mm,train
+02556.jpg,U>10,2,5,Ulcer >10 mm,train
+02557.jpg,U>10,1,5,Ulcer >10 mm,train
+02558.jpg,U>10,5,5,Ulcer >10 mm,test
+02559.jpg,U>10,4,5,Ulcer >10 mm,val
+02560.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02561.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02562.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02563.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02564.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02565.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02566.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02567.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02568.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02569.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02570.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02571.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02572.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02573.jpg,U>10,2,5,Ulcer >10 mm,train
+02574.jpg,U>10,4,5,Ulcer >10 mm,val
+02575.jpg,U>10,3,5,Ulcer >10 mm,train
+02576.jpg,U>10,5,5,Ulcer >10 mm,test
+02577.jpg,U>10,3,5,Ulcer >10 mm,train
+02578.jpg,U>10,1,5,Ulcer >10 mm,train
+02579.jpg,N,5,0,Normal,test
+02580.jpg,N,3,0,Normal,train
+02581.jpg,N,5,0,Normal,test
+02582.jpg,N,2,0,Normal,train
+02583.jpg,N,2,0,Normal,train
+02584.jpg,N,3,0,Normal,train
+02585.jpg,N,3,0,Normal,train
+02586.jpg,N,1,0,Normal,train
+02587.jpg,N,4,0,Normal,val
+02588.jpg,N,2,0,Normal,train
+02589.jpg,N,5,0,Normal,test
+02590.jpg,N,3,0,Normal,train
+02591.jpg,N,2,0,Normal,train
+02592.jpg,N,4,0,Normal,val
+02593.jpg,N,2,0,Normal,train
+02594.jpg,N,1,0,Normal,train
+02595.jpg,N,3,0,Normal,train
+02596.jpg,N,4,0,Normal,val
+02597.jpg,AU,2,3,Aphthoid Ulcer,train
+02598.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02599.jpg,N,1,0,Normal,train
+02600.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02601.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02602.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02603.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02604.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02605.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02606.jpg,N,3,0,Normal,train
+02607.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02608.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02609.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02610.jpg,N,4,0,Normal,val
+02611.jpg,N,2,0,Normal,train
+02612.jpg,N,2,0,Normal,train
+02613.jpg,N,3,0,Normal,train
+02614.jpg,AU,2,3,Aphthoid Ulcer,train
+02615.jpg,AU,2,3,Aphthoid Ulcer,train
+02616.jpg,AU,2,3,Aphthoid Ulcer,train
+02617.jpg,AU,3,3,Aphthoid Ulcer,train
+02618.jpg,N,5,0,Normal,test
+02619.jpg,AU,4,3,Aphthoid Ulcer,val
+02620.jpg,N,4,0,Normal,val
+02621.jpg,N,4,0,Normal,val
+02622.jpg,N,2,0,Normal,train
+02623.jpg,N,4,0,Normal,val
+02624.jpg,N,4,0,Normal,val
+02625.jpg,N,3,0,Normal,train
+02626.jpg,N,4,0,Normal,val
+02627.jpg,N,1,0,Normal,train
+02628.jpg,N,1,0,Normal,train
+02629.jpg,N,2,0,Normal,train
+02630.jpg,N,2,0,Normal,train
+02631.jpg,N,5,0,Normal,test
+02632.jpg,N,1,0,Normal,train
+02633.jpg,N,5,0,Normal,test
+02634.jpg,N,5,0,Normal,test
+02635.jpg,N,4,0,Normal,val
+02636.jpg,N,1,0,Normal,train
+02637.jpg,N,2,0,Normal,train
+02638.jpg,N,5,0,Normal,test
+02639.jpg,N,5,0,Normal,test
+02640.jpg,N,1,0,Normal,train
+02641.jpg,N,3,0,Normal,train
+02642.jpg,N,5,0,Normal,test
+02643.jpg,N,3,0,Normal,train
+02644.jpg,N,4,0,Normal,val
+02645.jpg,N,5,0,Normal,test
+02646.jpg,N,4,0,Normal,val
+02647.jpg,N,2,0,Normal,train
+02648.jpg,N,1,0,Normal,train
+02649.jpg,N,1,0,Normal,train
+02650.jpg,N,1,0,Normal,train
+02651.jpg,N,1,0,Normal,train
+02652.jpg,N,5,0,Normal,test
+02653.jpg,N,3,0,Normal,train
+02654.jpg,N,4,0,Normal,val
+02655.jpg,N,4,0,Normal,val
+02656.jpg,N,3,0,Normal,train
+02657.jpg,N,2,0,Normal,train
+02658.jpg,N,3,0,Normal,train
+02659.jpg,N,3,0,Normal,train
+02660.jpg,N,5,0,Normal,test
+02661.jpg,N,1,0,Normal,train
+02662.jpg,N,2,0,Normal,train
+02663.jpg,AU,5,3,Aphthoid Ulcer,test
+02664.jpg,AU,3,3,Aphthoid Ulcer,train
+02665.jpg,AU,2,3,Aphthoid Ulcer,train
+02666.jpg,AU,3,3,Aphthoid Ulcer,train
+02667.jpg,AU,4,3,Aphthoid Ulcer,val
+02668.jpg,AU,1,3,Aphthoid Ulcer,train
+02669.jpg,N,1,0,Normal,train
+02670.jpg,AU,1,3,Aphthoid Ulcer,train
+02671.jpg,AU,2,3,Aphthoid Ulcer,train
+02672.jpg,AU,3,3,Aphthoid Ulcer,train
+02673.jpg,N,2,0,Normal,train
+02674.jpg,N,1,0,Normal,train
+02675.jpg,N,1,0,Normal,train
+02676.jpg,N,1,0,Normal,train
+02677.jpg,N,5,0,Normal,test
+02678.jpg,N,5,0,Normal,test
+02679.jpg,N,4,0,Normal,val
+02680.jpg,N,2,0,Normal,train
+02681.jpg,N,5,0,Normal,test
+02682.jpg,N,5,0,Normal,test
+02683.jpg,N,4,0,Normal,val
+02684.jpg,N,2,0,Normal,train
+02685.jpg,N,4,0,Normal,val
+02686.jpg,N,2,0,Normal,train
+02687.jpg,N,2,0,Normal,train
+02688.jpg,N,4,0,Normal,val
+02689.jpg,N,4,0,Normal,val
+02690.jpg,N,3,0,Normal,train
+02691.jpg,N,3,0,Normal,train
+02692.jpg,N,3,0,Normal,train
+02693.jpg,N,4,0,Normal,val
+02694.jpg,N,2,0,Normal,train
+02695.jpg,N,1,0,Normal,train
+02696.jpg,N,3,0,Normal,train
+02697.jpg,N,3,0,Normal,train
+02698.jpg,N,2,0,Normal,train
+02699.jpg,N,3,0,Normal,train
+02700.jpg,N,2,0,Normal,train
+02701.jpg,N,3,0,Normal,train
+02702.jpg,N,1,0,Normal,train
+02703.jpg,N,1,0,Normal,train
+02704.jpg,N,2,0,Normal,train
+02705.jpg,N,1,0,Normal,train
+02706.jpg,N,4,0,Normal,val
+02707.jpg,N,5,0,Normal,test
+02708.jpg,N,3,0,Normal,train
+02709.jpg,N,5,0,Normal,test
+02710.jpg,N,5,0,Normal,test
+02711.jpg,N,1,0,Normal,train
+02712.jpg,N,2,0,Normal,train
+02713.jpg,N,5,0,Normal,test
+02714.jpg,N,2,0,Normal,train
+02715.jpg,N,4,0,Normal,val
+02716.jpg,N,4,0,Normal,val
+02717.jpg,N,2,0,Normal,train
+02718.jpg,N,2,0,Normal,train
+02719.jpg,N,2,0,Normal,train
+02720.jpg,N,5,0,Normal,test
+02721.jpg,N,5,0,Normal,test
+02722.jpg,N,3,0,Normal,train
+02723.jpg,N,2,0,Normal,train
+02724.jpg,N,5,0,Normal,test
+02725.jpg,N,5,0,Normal,test
+02726.jpg,N,1,0,Normal,train
+02727.jpg,N,4,0,Normal,val
+02728.jpg,N,4,0,Normal,val
+02729.jpg,N,1,0,Normal,train
+02730.jpg,N,2,0,Normal,train
+02731.jpg,N,2,0,Normal,train
+02732.jpg,N,4,0,Normal,val
+02733.jpg,N,2,0,Normal,train
+02734.jpg,N,4,0,Normal,val
+02735.jpg,N,1,0,Normal,train
+02736.jpg,N,4,0,Normal,val
+02737.jpg,N,2,0,Normal,train
+02738.jpg,N,4,0,Normal,val
+02739.jpg,N,1,0,Normal,train
+02740.jpg,N,1,0,Normal,train
+02741.jpg,N,2,0,Normal,train
+02742.jpg,N,2,0,Normal,train
+02743.jpg,N,3,0,Normal,train
+02744.jpg,N,1,0,Normal,train
+02745.jpg,N,3,0,Normal,train
+02746.jpg,N,2,0,Normal,train
+02747.jpg,N,1,0,Normal,train
+02748.jpg,N,2,0,Normal,train
+02749.jpg,N,2,0,Normal,train
+02750.jpg,N,3,0,Normal,train
+02751.jpg,N,1,0,Normal,train
+02752.jpg,N,5,0,Normal,test
+02753.jpg,N,1,0,Normal,train
+02754.jpg,N,5,0,Normal,test
+02755.jpg,N,4,0,Normal,val
+02756.jpg,N,4,0,Normal,val
+02757.jpg,N,1,0,Normal,train
+02758.jpg,N,2,0,Normal,train
+02759.jpg,N,4,0,Normal,val
+02760.jpg,N,4,0,Normal,val
+02761.jpg,N,4,0,Normal,val
+02762.jpg,N,5,0,Normal,test
+02763.jpg,N,2,0,Normal,train
+02764.jpg,N,5,0,Normal,test
+02765.jpg,N,2,0,Normal,train
+02766.jpg,N,1,0,Normal,train
+02767.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02768.jpg,AU,3,3,Aphthoid Ulcer,train
+02769.jpg,AU,2,3,Aphthoid Ulcer,train
+02770.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02771.jpg,N,4,0,Normal,val
+02772.jpg,N,5,0,Normal,test
+02773.jpg,AU,3,3,Aphthoid Ulcer,train
+02774.jpg,AU,3,3,Aphthoid Ulcer,train
+02775.jpg,AU,2,3,Aphthoid Ulcer,train
+02776.jpg,AU,5,3,Aphthoid Ulcer,test
+02777.jpg,AU,2,3,Aphthoid Ulcer,train
+02778.jpg,N,1,0,Normal,train
+02779.jpg,N,5,0,Normal,test
+02780.jpg,N,3,0,Normal,train
+02781.jpg,N,5,0,Normal,test
+02782.jpg,N,1,0,Normal,train
+02783.jpg,N,2,0,Normal,train
+02784.jpg,N,4,0,Normal,val
+02785.jpg,N,2,0,Normal,train
+02786.jpg,N,3,0,Normal,train
+02787.jpg,N,1,0,Normal,train
+02788.jpg,N,4,0,Normal,val
+02789.jpg,N,5,0,Normal,test
+02790.jpg,N,2,0,Normal,train
+02791.jpg,N,3,0,Normal,train
+02792.jpg,N,4,0,Normal,val
+02793.jpg,N,3,0,Normal,train
+02794.jpg,N,1,0,Normal,train
+02795.jpg,N,4,0,Normal,val
+02796.jpg,N,4,0,Normal,val
+02797.jpg,N,2,0,Normal,train
+02798.jpg,N,2,0,Normal,train
+02799.jpg,N,1,0,Normal,train
+02800.jpg,N,1,0,Normal,train
+02801.jpg,N,3,0,Normal,train
+02802.jpg,N,2,0,Normal,train
+02803.jpg,N,4,0,Normal,val
+02804.jpg,N,4,0,Normal,val
+02805.jpg,N,3,0,Normal,train
+02806.jpg,N,2,0,Normal,train
+02807.jpg,N,4,0,Normal,val
+02808.jpg,N,3,0,Normal,train
+02809.jpg,N,2,0,Normal,train
+02810.jpg,N,5,0,Normal,test
+02811.jpg,N,3,0,Normal,train
+02812.jpg,N,3,0,Normal,train
+02813.jpg,N,5,0,Normal,test
+02814.jpg,N,4,0,Normal,val
+02815.jpg,N,5,0,Normal,test
+02816.jpg,N,3,0,Normal,train
+02817.jpg,O,5,2,Oedema,test
+02818.jpg,N,2,0,Normal,train
+02819.jpg,N,2,0,Normal,train
+02820.jpg,N,4,0,Normal,val
+02821.jpg,N,3,0,Normal,train
+02822.jpg,N,2,0,Normal,train
+02823.jpg,N,1,0,Normal,train
+02824.jpg,N,5,0,Normal,test
+02825.jpg,N,1,0,Normal,train
+02826.jpg,N,4,0,Normal,val
+02827.jpg,N,1,0,Normal,train
+02828.jpg,N,2,0,Normal,train
+02829.jpg,N,2,0,Normal,train
+02830.jpg,N,4,0,Normal,val
+02831.jpg,U>10,1,5,Ulcer >10 mm,train
+02832.jpg,U>10,5,5,Ulcer >10 mm,test
+02833.jpg,U>10,1,5,Ulcer >10 mm,train
+02834.jpg,U>10,5,5,Ulcer >10 mm,test
+02835.jpg,U>10,3,5,Ulcer >10 mm,train
+02836.jpg,U>10,4,5,Ulcer >10 mm,val
+02837.jpg,U>10,1,5,Ulcer >10 mm,train
+02838.jpg,U>10,5,5,Ulcer >10 mm,test
+02839.jpg,N,4,0,Normal,val
+02840.jpg,U>10,2,5,Ulcer >10 mm,train
+02841.jpg,U>10,4,5,Ulcer >10 mm,val
+02842.jpg,U>10,2,5,Ulcer >10 mm,train
+02843.jpg,U>10,4,5,Ulcer >10 mm,val
+02844.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02845.jpg,N,1,0,Normal,train
+02846.jpg,N,3,0,Normal,train
+02847.jpg,N,5,0,Normal,test
+02848.jpg,N,4,0,Normal,val
+02849.jpg,N,1,0,Normal,train
+02850.jpg,U>10,2,5,Ulcer >10 mm,train
+02851.jpg,U>10,5,5,Ulcer >10 mm,test
+02852.jpg,U>10,3,5,Ulcer >10 mm,train
+02853.jpg,U>10,4,5,Ulcer >10 mm,val
+02854.jpg,U>10,2,5,Ulcer >10 mm,train
+02855.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02856.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02857.jpg,U>10,3,5,Ulcer >10 mm,train
+02858.jpg,U>10,1,5,Ulcer >10 mm,train
+02859.jpg,U>10,4,5,Ulcer >10 mm,val
+02860.jpg,U>10,3,5,Ulcer >10 mm,train
+02861.jpg,U>10,3,5,Ulcer >10 mm,train
+02862.jpg,U>10,2,5,Ulcer >10 mm,train
+02863.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02864.jpg,U>10,4,5,Ulcer >10 mm,val
+02865.jpg,U>10,5,5,Ulcer >10 mm,test
+02866.jpg,U>10,4,5,Ulcer >10 mm,val
+02867.jpg,U>10,3,5,Ulcer >10 mm,train
+02868.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02869.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02870.jpg,U>10,4,5,Ulcer >10 mm,val
+02871.jpg,U>10,2,5,Ulcer >10 mm,train
+02872.jpg,U>10,1,5,Ulcer >10 mm,train
+02873.jpg,U>10,3,5,Ulcer >10 mm,train
+02874.jpg,U>10,4,5,Ulcer >10 mm,val
+02875.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02876.jpg,U>10,3,5,Ulcer >10 mm,train
+02877.jpg,U>10,2,5,Ulcer >10 mm,train
+02878.jpg,U>10,2,5,Ulcer >10 mm,train
+02879.jpg,U>10,2,5,Ulcer >10 mm,train
+02880.jpg,U>10,4,5,Ulcer >10 mm,val
+02881.jpg,U>10,1,5,Ulcer >10 mm,train
+02882.jpg,U>10,2,5,Ulcer >10 mm,train
+02883.jpg,U>10,1,5,Ulcer >10 mm,train
+02884.jpg,U>10,1,5,Ulcer >10 mm,train
+02885.jpg,U>10,2,5,Ulcer >10 mm,train
+02886.jpg,U>10,1,5,Ulcer >10 mm,train
+02887.jpg,U>10,3,5,Ulcer >10 mm,train
+02888.jpg,U>10,3,5,Ulcer >10 mm,train
+02889.jpg,U>10,5,5,Ulcer >10 mm,test
+02890.jpg,U>10,2,5,Ulcer >10 mm,train
+02891.jpg,U>10,5,5,Ulcer >10 mm,test
+02892.jpg,U>10,5,5,Ulcer >10 mm,test
+02893.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02894.jpg,U>10,4,5,Ulcer >10 mm,val
+02895.jpg,U>10,1,5,Ulcer >10 mm,train
+02896.jpg,AU,3,3,Aphthoid Ulcer,train
+02897.jpg,AU,5,3,Aphthoid Ulcer,test
+02898.jpg,AU,5,3,Aphthoid Ulcer,test
+02899.jpg,AU,2,3,Aphthoid Ulcer,train
+02900.jpg,U>10,5,5,Ulcer >10 mm,test
+02901.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02902.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+02903.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02904.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+02905.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02906.jpg,U>10,2,5,Ulcer >10 mm,train
+02907.jpg,U>10,5,5,Ulcer >10 mm,test
+02908.jpg,U>10,2,5,Ulcer >10 mm,train
+02909.jpg,U>10,5,5,Ulcer >10 mm,test
+02910.jpg,U>10,2,5,Ulcer >10 mm,train
+02911.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+02912.jpg,U>10,3,5,Ulcer >10 mm,train
+02913.jpg,U>10,3,5,Ulcer >10 mm,train
+02914.jpg,U>10,3,5,Ulcer >10 mm,train
+02915.jpg,U>10,4,5,Ulcer >10 mm,val
+02916.jpg,U>10,2,5,Ulcer >10 mm,train
+02917.jpg,U>10,5,5,Ulcer >10 mm,test
+02918.jpg,U>10,4,5,Ulcer >10 mm,val
+02919.jpg,U>10,2,5,Ulcer >10 mm,train
+02920.jpg,U>10,2,5,Ulcer >10 mm,train
+02921.jpg,U>10,4,5,Ulcer >10 mm,val
+02922.jpg,U>10,1,5,Ulcer >10 mm,train
+02923.jpg,U>10,3,5,Ulcer >10 mm,train
+02924.jpg,U>10,5,5,Ulcer >10 mm,test
+02925.jpg,U>10,3,5,Ulcer >10 mm,train
+02926.jpg,U>10,4,5,Ulcer >10 mm,val
+02927.jpg,U>10,2,5,Ulcer >10 mm,train
+02928.jpg,U>10,3,5,Ulcer >10 mm,train
+02929.jpg,U>10,5,5,Ulcer >10 mm,test
+02930.jpg,U>10,5,5,Ulcer >10 mm,test
+02931.jpg,U>10,2,5,Ulcer >10 mm,train
+02932.jpg,U>10,1,5,Ulcer >10 mm,train
+02933.jpg,AU,4,3,Aphthoid Ulcer,val
+02934.jpg,AU,2,3,Aphthoid Ulcer,train
+02935.jpg,AU,5,3,Aphthoid Ulcer,test
+02936.jpg,AU,5,3,Aphthoid Ulcer,test
+02937.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02938.jpg,N,1,0,Normal,train
+02939.jpg,N,2,0,Normal,train
+02940.jpg,N,4,0,Normal,val
+02941.jpg,N,3,0,Normal,train
+02942.jpg,N,3,0,Normal,train
+02943.jpg,N,5,0,Normal,test
+02944.jpg,N,3,0,Normal,train
+02945.jpg,N,5,0,Normal,test
+02946.jpg,N,4,0,Normal,val
+02947.jpg,N,4,0,Normal,val
+02948.jpg,N,1,0,Normal,train
+02949.jpg,N,2,0,Normal,train
+02950.jpg,N,5,0,Normal,test
+02951.jpg,N,2,0,Normal,train
+02952.jpg,N,4,0,Normal,val
+02953.jpg,N,5,0,Normal,test
+02954.jpg,N,4,0,Normal,val
+02955.jpg,N,1,0,Normal,train
+02956.jpg,N,5,0,Normal,test
+02957.jpg,N,1,0,Normal,train
+02958.jpg,N,5,0,Normal,test
+02959.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+02960.jpg,AU,2,3,Aphthoid Ulcer,train
+02961.jpg,AU,1,3,Aphthoid Ulcer,train
+02962.jpg,N,3,0,Normal,train
+02963.jpg,N,5,0,Normal,test
+02964.jpg,N,4,0,Normal,val
+02965.jpg,N,3,0,Normal,train
+02966.jpg,N,2,0,Normal,train
+02967.jpg,N,1,0,Normal,train
+02968.jpg,N,5,0,Normal,test
+02969.jpg,N,1,0,Normal,train
+02970.jpg,AU,5,3,Aphthoid Ulcer,test
+02971.jpg,AU,5,3,Aphthoid Ulcer,test
+02972.jpg,AU,1,3,Aphthoid Ulcer,train
+02973.jpg,AU,4,3,Aphthoid Ulcer,val
+02974.jpg,AU,1,3,Aphthoid Ulcer,train
+02975.jpg,AU,5,3,Aphthoid Ulcer,test
+02976.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+02977.jpg,AU,2,3,Aphthoid Ulcer,train
+02978.jpg,AU,3,3,Aphthoid Ulcer,train
+02979.jpg,AU,5,3,Aphthoid Ulcer,test
+02980.jpg,AU,3,3,Aphthoid Ulcer,train
+02981.jpg,AU,2,3,Aphthoid Ulcer,train
+02982.jpg,AU,1,3,Aphthoid Ulcer,train
+02983.jpg,AU,5,3,Aphthoid Ulcer,test
+02984.jpg,AU,3,3,Aphthoid Ulcer,train
+02985.jpg,AU,2,3,Aphthoid Ulcer,train
+02986.jpg,AU,3,3,Aphthoid Ulcer,train
+02987.jpg,AU,4,3,Aphthoid Ulcer,val
+02988.jpg,AU,3,3,Aphthoid Ulcer,train
+02989.jpg,AU,5,3,Aphthoid Ulcer,test
+02990.jpg,AU,3,3,Aphthoid Ulcer,train
+02991.jpg,AU,5,3,Aphthoid Ulcer,test
+02992.jpg,N,3,0,Normal,train
+02993.jpg,E,2,1,Erythema,train
+02994.jpg,N,3,0,Normal,train
+02995.jpg,N,5,0,Normal,test
+02996.jpg,N,1,0,Normal,train
+02997.jpg,N,4,0,Normal,val
+02998.jpg,N,3,0,Normal,train
+02999.jpg,N,5,0,Normal,test
+03000.jpg,N,3,0,Normal,train
+03001.jpg,N,4,0,Normal,val
+03002.jpg,N,3,0,Normal,train
+03003.jpg,N,4,0,Normal,val
+03004.jpg,N,2,0,Normal,train
+03005.jpg,N,5,0,Normal,test
+03006.jpg,N,3,0,Normal,train
+03007.jpg,N,4,0,Normal,val
+03008.jpg,N,4,0,Normal,val
+03009.jpg,N,3,0,Normal,train
+03010.jpg,N,4,0,Normal,val
+03011.jpg,N,5,0,Normal,test
+03012.jpg,N,5,0,Normal,test
+03013.jpg,N,3,0,Normal,train
+03014.jpg,N,2,0,Normal,train
+03015.jpg,N,4,0,Normal,val
+03016.jpg,N,2,0,Normal,train
+03017.jpg,N,4,0,Normal,val
+03018.jpg,N,5,0,Normal,test
+03019.jpg,N,3,0,Normal,train
+03020.jpg,N,3,0,Normal,train
+03021.jpg,N,5,0,Normal,test
+03022.jpg,N,2,0,Normal,train
+03023.jpg,N,2,0,Normal,train
+03024.jpg,N,3,0,Normal,train
+03025.jpg,N,2,0,Normal,train
+03026.jpg,N,3,0,Normal,train
+03027.jpg,N,3,0,Normal,train
+03028.jpg,N,4,0,Normal,val
+03029.jpg,N,5,0,Normal,test
+03030.jpg,N,3,0,Normal,train
+03031.jpg,N,5,0,Normal,test
+03032.jpg,N,5,0,Normal,test
+03033.jpg,N,1,0,Normal,train
+03034.jpg,N,3,0,Normal,train
+03035.jpg,N,1,0,Normal,train
+03036.jpg,N,5,0,Normal,test
+03037.jpg,N,4,0,Normal,val
+03038.jpg,N,1,0,Normal,train
+03039.jpg,N,5,0,Normal,test
+03040.jpg,N,3,0,Normal,train
+03041.jpg,N,1,0,Normal,train
+03042.jpg,N,1,0,Normal,train
+03043.jpg,N,4,0,Normal,val
+03044.jpg,N,5,0,Normal,test
+03045.jpg,N,1,0,Normal,train
+03046.jpg,N,2,0,Normal,train
+03047.jpg,N,4,0,Normal,val
+03048.jpg,N,5,0,Normal,test
+03049.jpg,N,4,0,Normal,val
+03050.jpg,N,3,0,Normal,train
+03051.jpg,N,2,0,Normal,train
+03052.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+03053.jpg,N,3,0,Normal,train
+03054.jpg,N,5,0,Normal,test
+03055.jpg,N,3,0,Normal,train
+03056.jpg,N,2,0,Normal,train
+03057.jpg,N,3,0,Normal,train
+03058.jpg,N,1,0,Normal,train
+03059.jpg,N,5,0,Normal,test
+03060.jpg,N,5,0,Normal,test
+03061.jpg,N,4,0,Normal,val
+03062.jpg,N,3,0,Normal,train
+03063.jpg,N,5,0,Normal,test
+03064.jpg,N,4,0,Normal,val
+03065.jpg,N,4,0,Normal,val
+03066.jpg,N,1,0,Normal,train
+03067.jpg,N,3,0,Normal,train
+03068.jpg,N,1,0,Normal,train
+03069.jpg,N,4,0,Normal,val
+03070.jpg,N,5,0,Normal,test
+03071.jpg,N,5,0,Normal,test
+03072.jpg,N,4,0,Normal,val
+03073.jpg,N,3,0,Normal,train
+03074.jpg,N,3,0,Normal,train
+03075.jpg,N,2,0,Normal,train
+03076.jpg,N,1,0,Normal,train
+03077.jpg,N,5,0,Normal,test
+03078.jpg,N,5,0,Normal,test
+03079.jpg,N,1,0,Normal,train
+03080.jpg,N,2,0,Normal,train
+03081.jpg,N,5,0,Normal,test
+03082.jpg,N,5,0,Normal,test
+03083.jpg,N,4,0,Normal,val
+03084.jpg,N,4,0,Normal,val
+03085.jpg,N,4,0,Normal,val
+03086.jpg,N,3,0,Normal,train
+03087.jpg,N,5,0,Normal,test
+03088.jpg,N,5,0,Normal,test
+03089.jpg,N,1,0,Normal,train
+03090.jpg,N,3,0,Normal,train
+03091.jpg,N,5,0,Normal,test
+03092.jpg,N,1,0,Normal,train
+03093.jpg,N,2,0,Normal,train
+03094.jpg,N,1,0,Normal,train
+03095.jpg,N,1,0,Normal,train
+03096.jpg,N,1,0,Normal,train
+03097.jpg,N,5,0,Normal,test
+03098.jpg,N,4,0,Normal,val
+03099.jpg,N,2,0,Normal,train
+03100.jpg,O,5,2,Oedema,test
+03101.jpg,N,3,0,Normal,train
+03102.jpg,N,4,0,Normal,val
+03103.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+03104.jpg,S,4,6,Stenosis,val
+03105.jpg,U>10,2,5,Ulcer >10 mm,train
+03106.jpg,U>10,5,5,Ulcer >10 mm,test
+03107.jpg,N,2,0,Normal,train
+03108.jpg,U>10,4,5,Ulcer >10 mm,val
+03109.jpg,S,4,6,Stenosis,val
+03110.jpg,U>10,4,5,Ulcer >10 mm,val
+03111.jpg,S,3,6,Stenosis,train
+03112.jpg,S,2,6,Stenosis,train
+03113.jpg,S,1,6,Stenosis,train
+03114.jpg,S,2,6,Stenosis,train
+03115.jpg,U>10,3,5,Ulcer >10 mm,train
+03116.jpg,U>10,3,5,Ulcer >10 mm,train
+03117.jpg,S,4,6,Stenosis,val
+03118.jpg,U>10,4,5,Ulcer >10 mm,val
+03119.jpg,U>10,2,5,Ulcer >10 mm,train
+03120.jpg,U>10,5,5,Ulcer >10 mm,test
+03121.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+03122.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+03123.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+03124.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+03125.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+03126.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+03127.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+03128.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+03129.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+03130.jpg,U>10,5,5,Ulcer >10 mm,test
+03131.jpg,U>10,4,5,Ulcer >10 mm,val
+03132.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+03133.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+03134.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+03135.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+03136.jpg,U>10,5,5,Ulcer >10 mm,test
+03137.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+03138.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+03139.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+03140.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+03141.jpg,O,1,2,Oedema,train
+03142.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+03143.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+03144.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+03145.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+03146.jpg,O,1,2,Oedema,train
+03147.jpg,N,4,0,Normal,val
+03148.jpg,N,1,0,Normal,train
+03149.jpg,N,5,0,Normal,test
+03150.jpg,N,4,0,Normal,val
+03151.jpg,N,5,0,Normal,test
+03152.jpg,N,2,0,Normal,train
+03153.jpg,N,3,0,Normal,train
+03154.jpg,N,1,0,Normal,train
+03155.jpg,N,5,0,Normal,test
+03156.jpg,E,3,1,Erythema,train
+03157.jpg,N,5,0,Normal,test
+03158.jpg,N,3,0,Normal,train
+03159.jpg,N,5,0,Normal,test
+03160.jpg,N,2,0,Normal,train
+03161.jpg,N,2,0,Normal,train
+03162.jpg,N,1,0,Normal,train
+03163.jpg,N,2,0,Normal,train
+03164.jpg,N,1,0,Normal,train
+03165.jpg,N,2,0,Normal,train
+03166.jpg,N,2,0,Normal,train
+03167.jpg,N,3,0,Normal,train
+03168.jpg,N,3,0,Normal,train
+03169.jpg,N,1,0,Normal,train
+03170.jpg,N,3,0,Normal,train
+03171.jpg,N,1,0,Normal,train
+03172.jpg,N,1,0,Normal,train
+03173.jpg,N,5,0,Normal,test
+03174.jpg,N,4,0,Normal,val
+03175.jpg,N,4,0,Normal,val
+03176.jpg,N,4,0,Normal,val
+03177.jpg,N,1,0,Normal,train
+03178.jpg,N,3,0,Normal,train
+03179.jpg,N,2,0,Normal,train
+03180.jpg,N,5,0,Normal,test
+03181.jpg,N,2,0,Normal,train
+03182.jpg,N,3,0,Normal,train
+03183.jpg,N,2,0,Normal,train
+03184.jpg,N,1,0,Normal,train
+03185.jpg,N,5,0,Normal,test
+03186.jpg,N,3,0,Normal,train
+03187.jpg,N,1,0,Normal,train
+03188.jpg,N,4,0,Normal,val
+03189.jpg,N,2,0,Normal,train
+03190.jpg,N,3,0,Normal,train
+03191.jpg,N,2,0,Normal,train
+03192.jpg,N,1,0,Normal,train
+03193.jpg,N,4,0,Normal,val
+03194.jpg,N,5,0,Normal,test
+03195.jpg,N,1,0,Normal,train
+03196.jpg,N,5,0,Normal,test
+03197.jpg,N,3,0,Normal,train
+03198.jpg,N,1,0,Normal,train
+03199.jpg,N,5,0,Normal,test
+03200.jpg,N,1,0,Normal,train
+03201.jpg,N,4,0,Normal,val
+03202.jpg,N,3,0,Normal,train
+03203.jpg,N,3,0,Normal,train
+03204.jpg,N,4,0,Normal,val
+03205.jpg,N,4,0,Normal,val
+03206.jpg,N,3,0,Normal,train
+03207.jpg,N,1,0,Normal,train
+03208.jpg,N,2,0,Normal,train
+03209.jpg,N,4,0,Normal,val
+03210.jpg,N,2,0,Normal,train
+03211.jpg,N,5,0,Normal,test
+03212.jpg,N,1,0,Normal,train
+03213.jpg,N,3,0,Normal,train
+03214.jpg,N,2,0,Normal,train
+03215.jpg,N,3,0,Normal,train
+03216.jpg,N,2,0,Normal,train
+03217.jpg,N,4,0,Normal,val
+03218.jpg,N,1,0,Normal,train
+03219.jpg,N,4,0,Normal,val
+03220.jpg,N,2,0,Normal,train
+03221.jpg,N,1,0,Normal,train
+03222.jpg,N,5,0,Normal,test
+03223.jpg,N,5,0,Normal,test
+03224.jpg,N,4,0,Normal,val
+03225.jpg,N,5,0,Normal,test
+03226.jpg,N,4,0,Normal,val
+03227.jpg,N,1,0,Normal,train
+03228.jpg,N,1,0,Normal,train
+03229.jpg,N,3,0,Normal,train
+03230.jpg,N,3,0,Normal,train
+03231.jpg,N,1,0,Normal,train
+03232.jpg,N,2,0,Normal,train
+03233.jpg,N,5,0,Normal,test
+03234.jpg,N,5,0,Normal,test
+03235.jpg,N,3,0,Normal,train
+03236.jpg,N,3,0,Normal,train
+03237.jpg,N,4,0,Normal,val
+03238.jpg,U>10,3,5,Ulcer >10 mm,train
+03239.jpg,U>10,2,5,Ulcer >10 mm,train
+03240.jpg,N,4,0,Normal,val
+03241.jpg,AU,3,3,Aphthoid Ulcer,train
+03242.jpg,AU,2,3,Aphthoid Ulcer,train
+03243.jpg,N,3,0,Normal,train
+03244.jpg,N,3,0,Normal,train
+03245.jpg,N,3,0,Normal,train
+03246.jpg,N,1,0,Normal,train
+03247.jpg,N,1,0,Normal,train
+03248.jpg,N,1,0,Normal,train
+03249.jpg,N,3,0,Normal,train
+03250.jpg,N,3,0,Normal,train
+03251.jpg,N,2,0,Normal,train
+03252.jpg,N,1,0,Normal,train
+03253.jpg,N,4,0,Normal,val
+03254.jpg,N,3,0,Normal,train
+03255.jpg,N,1,0,Normal,train
+03256.jpg,N,2,0,Normal,train
+03257.jpg,N,4,0,Normal,val
+03258.jpg,N,4,0,Normal,val
+03259.jpg,N,4,0,Normal,val
+03260.jpg,N,4,0,Normal,val
+03261.jpg,N,3,0,Normal,train
+03262.jpg,N,4,0,Normal,val
+03263.jpg,N,3,0,Normal,train
+03264.jpg,N,2,0,Normal,train
+03265.jpg,N,1,0,Normal,train
+03266.jpg,N,4,0,Normal,val
+03267.jpg,N,3,0,Normal,train
+03268.jpg,N,2,0,Normal,train
+03269.jpg,N,3,0,Normal,train
+03270.jpg,N,3,0,Normal,train
+03271.jpg,N,4,0,Normal,val
+03272.jpg,N,2,0,Normal,train
+03273.jpg,E,1,1,Erythema,train
+03274.jpg,E,4,1,Erythema,val
+03275.jpg,E,3,1,Erythema,train
+03276.jpg,E,5,1,Erythema,test
+03277.jpg,N,5,0,Normal,test
+03278.jpg,AU,2,3,Aphthoid Ulcer,train
+03279.jpg,AU,1,3,Aphthoid Ulcer,train
+03280.jpg,E,1,1,Erythema,train
+03281.jpg,E,2,1,Erythema,train
+03282.jpg,N,4,0,Normal,val
+03283.jpg,N,1,0,Normal,train
+03284.jpg,N,5,0,Normal,test
+03285.jpg,N,3,0,Normal,train
+03286.jpg,AU,5,3,Aphthoid Ulcer,test
+03287.jpg,AU,5,3,Aphthoid Ulcer,test
+03288.jpg,AU,2,3,Aphthoid Ulcer,train
+03289.jpg,AU,2,3,Aphthoid Ulcer,train
+03290.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+03291.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+03292.jpg,N,2,0,Normal,train
+03293.jpg,N,3,0,Normal,train
+03294.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+03295.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+03296.jpg,N,5,0,Normal,test
+03297.jpg,N,4,0,Normal,val
+03298.jpg,N,1,0,Normal,train
+03299.jpg,N,5,0,Normal,test
+03300.jpg,N,3,0,Normal,train
+03301.jpg,AU,1,3,Aphthoid Ulcer,train
+03302.jpg,N,1,0,Normal,train
+03303.jpg,N,2,0,Normal,train
+03304.jpg,AU,1,3,Aphthoid Ulcer,train
+03305.jpg,AU,1,3,Aphthoid Ulcer,train
+03306.jpg,AU,2,3,Aphthoid Ulcer,train
+03307.jpg,AU,1,3,Aphthoid Ulcer,train
+03308.jpg,AU,5,3,Aphthoid Ulcer,test
+03309.jpg,AU,3,3,Aphthoid Ulcer,train
+03310.jpg,AU,5,3,Aphthoid Ulcer,test
+03311.jpg,AU,2,3,Aphthoid Ulcer,train
+03312.jpg,AU,3,3,Aphthoid Ulcer,train
+03313.jpg,AU,3,3,Aphthoid Ulcer,train
+03314.jpg,N,5,0,Normal,test
+03315.jpg,N,5,0,Normal,test
+03316.jpg,N,4,0,Normal,val
+03317.jpg,N,4,0,Normal,val
+03318.jpg,N,5,0,Normal,test
+03319.jpg,N,3,0,Normal,train
+03320.jpg,N,1,0,Normal,train
+03321.jpg,N,1,0,Normal,train
+03322.jpg,N,3,0,Normal,train
+03323.jpg,N,1,0,Normal,train
+03324.jpg,N,3,0,Normal,train
+03325.jpg,N,2,0,Normal,train
+03326.jpg,N,2,0,Normal,train
+03327.jpg,N,3,0,Normal,train
+03328.jpg,N,1,0,Normal,train
+03329.jpg,E,2,1,Erythema,train
+03330.jpg,N,3,0,Normal,train
+03331.jpg,E,3,1,Erythema,train
+03332.jpg,N,4,0,Normal,val
+03333.jpg,N,2,0,Normal,train
+03334.jpg,N,1,0,Normal,train
+03335.jpg,N,3,0,Normal,train
+03336.jpg,N,3,0,Normal,train
+03337.jpg,N,5,0,Normal,test
+03338.jpg,N,3,0,Normal,train
+03339.jpg,N,4,0,Normal,val
+03340.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+03341.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+03342.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+03343.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+03344.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+03345.jpg,AU,5,3,Aphthoid Ulcer,test
+03346.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+03347.jpg,AU,5,3,Aphthoid Ulcer,test
+03348.jpg,AU,1,3,Aphthoid Ulcer,train
+03349.jpg,AU,5,3,Aphthoid Ulcer,test
+03350.jpg,AU,2,3,Aphthoid Ulcer,train
+03351.jpg,O,3,2,Oedema,train
+03352.jpg,AU,4,3,Aphthoid Ulcer,val
+03353.jpg,U3-10,4,4,Ulcer 3-10 mm,val
+03354.jpg,N,5,0,Normal,test
+03355.jpg,N,4,0,Normal,val
+03356.jpg,N,2,0,Normal,train
+03357.jpg,N,4,0,Normal,val
+03358.jpg,N,4,0,Normal,val
+03359.jpg,N,5,0,Normal,test
+03360.jpg,N,4,0,Normal,val
+03361.jpg,N,3,0,Normal,train
+03362.jpg,N,1,0,Normal,train
+03363.jpg,N,3,0,Normal,train
+03364.jpg,N,4,0,Normal,val
+03365.jpg,E,4,1,Erythema,val
+03366.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+03367.jpg,N,1,0,Normal,train
+03368.jpg,N,4,0,Normal,val
+03369.jpg,N,5,0,Normal,test
+03370.jpg,U>10,4,5,Ulcer >10 mm,val
+03371.jpg,N,4,0,Normal,val
+03372.jpg,N,2,0,Normal,train
+03373.jpg,U3-10,2,4,Ulcer 3-10 mm,train
+03374.jpg,E,3,1,Erythema,train
+03375.jpg,O,5,2,Oedema,test
+03376.jpg,N,1,0,Normal,train
+03377.jpg,E,4,1,Erythema,val
+03378.jpg,N,1,0,Normal,train
+03379.jpg,N,5,0,Normal,test
+03380.jpg,N,4,0,Normal,val
+03381.jpg,N,5,0,Normal,test
+03382.jpg,N,4,0,Normal,val
+03383.jpg,N,5,0,Normal,test
+03384.jpg,U>10,4,5,Ulcer >10 mm,val
+03385.jpg,N,1,0,Normal,train
+03386.jpg,N,3,0,Normal,train
+03387.jpg,N,4,0,Normal,val
+03388.jpg,N,5,0,Normal,test
+03389.jpg,N,4,0,Normal,val
+03390.jpg,N,1,0,Normal,train
+03391.jpg,N,2,0,Normal,train
+03392.jpg,N,4,0,Normal,val
+03393.jpg,N,1,0,Normal,train
+03394.jpg,N,2,0,Normal,train
+03395.jpg,N,3,0,Normal,train
+03396.jpg,E,4,1,Erythema,val
+03397.jpg,N,3,0,Normal,train
+03398.jpg,N,3,0,Normal,train
+03399.jpg,S,5,6,Stenosis,test
+03400.jpg,N,3,0,Normal,train
+03401.jpg,N,2,0,Normal,train
+03402.jpg,S,3,6,Stenosis,train
+03403.jpg,N,5,0,Normal,test
+03404.jpg,N,3,0,Normal,train
+03405.jpg,N,1,0,Normal,train
+03406.jpg,N,2,0,Normal,train
+03407.jpg,AU,4,3,Aphthoid Ulcer,val
+03408.jpg,N,1,0,Normal,train
+03409.jpg,O,2,2,Oedema,train
+03410.jpg,AU,1,3,Aphthoid Ulcer,train
+03411.jpg,AU,4,3,Aphthoid Ulcer,val
+03412.jpg,N,1,0,Normal,train
+03413.jpg,N,1,0,Normal,train
+03414.jpg,N,5,0,Normal,test
+03415.jpg,N,5,0,Normal,test
+03416.jpg,N,4,0,Normal,val
+03417.jpg,N,3,0,Normal,train
+03418.jpg,N,5,0,Normal,test
+03419.jpg,U3-10,5,4,Ulcer 3-10 mm,test
+03420.jpg,N,5,0,Normal,test
+03421.jpg,N,4,0,Normal,val
+03422.jpg,N,1,0,Normal,train
+03423.jpg,E,2,1,Erythema,train
+03424.jpg,N,1,0,Normal,train
+03425.jpg,N,4,0,Normal,val
+03426.jpg,O,3,2,Oedema,train
+03427.jpg,N,4,0,Normal,val
+03428.jpg,N,5,0,Normal,test
+03429.jpg,N,5,0,Normal,test
+03430.jpg,N,1,0,Normal,train
+03431.jpg,N,2,0,Normal,train
+03432.jpg,N,5,0,Normal,test
+03433.jpg,N,3,0,Normal,train
+03434.jpg,N,4,0,Normal,val
+03435.jpg,N,1,0,Normal,train
+03436.jpg,N,5,0,Normal,test
+03437.jpg,AU,4,3,Aphthoid Ulcer,val
+03438.jpg,N,1,0,Normal,train
+03439.jpg,N,4,0,Normal,val
+03440.jpg,N,5,0,Normal,test
+03441.jpg,N,1,0,Normal,train
+03442.jpg,N,3,0,Normal,train
+03443.jpg,N,1,0,Normal,train
+03444.jpg,N,3,0,Normal,train
+03445.jpg,N,1,0,Normal,train
+03446.jpg,N,2,0,Normal,train
+03447.jpg,N,4,0,Normal,val
+03448.jpg,N,2,0,Normal,train
+03449.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+03450.jpg,O,1,2,Oedema,train
+03451.jpg,N,2,0,Normal,train
+03452.jpg,N,1,0,Normal,train
+03453.jpg,N,4,0,Normal,val
+03454.jpg,N,3,0,Normal,train
+03455.jpg,U>10,1,5,Ulcer >10 mm,train
+03456.jpg,N,4,0,Normal,val
+03457.jpg,N,1,0,Normal,train
+03458.jpg,N,4,0,Normal,val
+03459.jpg,N,2,0,Normal,train
+03460.jpg,AU,1,3,Aphthoid Ulcer,train
+03461.jpg,N,1,0,Normal,train
+03462.jpg,N,5,0,Normal,test
+03463.jpg,N,2,0,Normal,train
+03464.jpg,N,3,0,Normal,train
+03465.jpg,N,4,0,Normal,val
+03466.jpg,N,2,0,Normal,train
+03467.jpg,N,3,0,Normal,train
+03468.jpg,N,2,0,Normal,train
+03469.jpg,N,4,0,Normal,val
+03470.jpg,AU,5,3,Aphthoid Ulcer,test
+03471.jpg,N,2,0,Normal,train
+03472.jpg,N,4,0,Normal,val
+03473.jpg,N,4,0,Normal,val
+03474.jpg,N,4,0,Normal,val
+03475.jpg,N,3,0,Normal,train
+03476.jpg,N,4,0,Normal,val
+03477.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+03478.jpg,AU,1,3,Aphthoid Ulcer,train
+03479.jpg,N,1,0,Normal,train
+03480.jpg,N,4,0,Normal,val
+03481.jpg,N,4,0,Normal,val
+03482.jpg,AU,3,3,Aphthoid Ulcer,train
+03483.jpg,N,4,0,Normal,val
+03484.jpg,N,1,0,Normal,train
+03485.jpg,N,2,0,Normal,train
+03486.jpg,N,3,0,Normal,train
+03487.jpg,N,3,0,Normal,train
+03488.jpg,N,4,0,Normal,val
+03489.jpg,N,2,0,Normal,train
+03490.jpg,N,4,0,Normal,val
+03491.jpg,N,1,0,Normal,train
+03492.jpg,N,1,0,Normal,train
+03493.jpg,U3-10,1,4,Ulcer 3-10 mm,train
+03494.jpg,N,3,0,Normal,train
+03495.jpg,E,4,1,Erythema,val
+03496.jpg,N,1,0,Normal,train
+03497.jpg,U3-10,3,4,Ulcer 3-10 mm,train
+03498.jpg,N,5,0,Normal,test
