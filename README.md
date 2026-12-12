@@ -6,9 +6,9 @@ We compare three ways of adapting pretrained vision models to classify Crohn's d
 
 | Task | Approach | Notebook |
 |:---:|---|---|
-| 1 | Supervised **ResNet-50** (ImageNet), with an ablation over class weighting and dropout | [`02_baseline_resnet50.ipynb`](notebooks/02_baseline_resnet50.ipynb) |
-| 2 | **DINOv2 ViT-S/14**: frozen backbone vs. full fine-tuning, calibration and selective prediction | [`03_dinov2_vit.ipynb`](notebooks/03_dinov2_vit.ipynb) |
-| 3 | **SimCLR** contrastive pretraining on unlabelled **Kvasir-Capsule** frames, then linear probe and fine-tuning on CrohnIPI | [`04_simclr_kvasir.ipynb`](notebooks/04_simclr_kvasir.ipynb) |
+| 1 | Supervised **ResNet-50** (He et al., 2016; ImageNet), with an ablation over class weighting and dropout | [`02_baseline_resnet50.ipynb`](notebooks/02_baseline_resnet50.ipynb) |
+| 2 | **DINOv2 ViT-S/14** (Oquab et al., 2024): frozen backbone vs. full fine-tuning, calibration and selective prediction | [`03_dinov2_vit.ipynb`](notebooks/03_dinov2_vit.ipynb) |
+| 3 | **SimCLR** (Chen et al., 2020) contrastive pretraining on unlabelled **Kvasir-Capsule** frames, then linear probe and fine-tuning on CrohnIPI | [`04_simclr_kvasir.ipynb`](notebooks/04_simclr_kvasir.ipynb) |
 
 Notebook [`01_eda_and_split.ipynb`](notebooks/01_eda_and_split.ipynb) prepares the data and the shared split, and [`05_summary.ipynb`](notebooks/05_summary.ipynb) compares all tasks from their saved results.
 
@@ -43,7 +43,7 @@ Full tables, per-class results, paired statistical tests and limitations are in 
 
 ## Data
 
-**CrohnIPI** ([Zenodo record 14616507](https://zenodo.org/records/14616507)): 3,484 labelled 320×320 RGB frames from small-bowel capsule endoscopy, in 7 classes with a ~17× imbalance.
+**CrohnIPI** ([Zenodo record 14616507](https://zenodo.org/records/14616507), Vallée et al., 2020): 3,484 labelled 320×320 RGB frames from small-bowel capsule endoscopy, in 7 classes with a ~17× imbalance.
 
 | Class | Normal | Erythema | Oedema | Aphthoid Ulcer | Ulcer 3-10 mm | Ulcer >10 mm | Stenosis |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -99,8 +99,8 @@ Each notebook has an **Open in Colab** badge at the top and can also be run loca
 ## Methods at a glance
 
 - **Metrics.** Macro-F1 is the primary metric because of the class imbalance; balanced accuracy, accuracy and weighted F1 are also reported. Model selection uses validation macro-F1 only, and each test evaluation is run once.
-- **Explainability.** Grad-CAM on the last convolutional block (ResNet-50, also comparing ImageNet and SimCLR initialisation) and on the last transformer block (DINOv2).
-- **Uncertainty and calibration.** MC-Dropout (T = 30) with predictive entropy; ECE and NLL for every fine-tuned model, temperature scaling for Tasks 1 and 2, and for DINOv2 a validation-calibrated selective-prediction threshold.
+- **Explainability.** Grad-CAM (Selvaraju et al., 2017) on the last convolutional block (ResNet-50, also comparing ImageNet and SimCLR initialisation) and on the last transformer block (DINOv2).
+- **Uncertainty and calibration.** MC-Dropout (Gal & Ghahramani, 2016; T = 30) with predictive entropy; ECE and NLL for every fine-tuned model, temperature scaling (Guo et al., 2017) for Tasks 1 and 2, and for DINOv2 a validation-calibrated selective-prediction threshold.
 - **Statistics.** DINOv2 and SimCLR runs use five seeds; notebooks 03 and 05 report seed confidence intervals and paired block-bootstrap intervals over test images.
 
 ## Limitations
