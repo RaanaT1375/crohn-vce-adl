@@ -75,7 +75,7 @@ crohn-vce-adl/
 │   ├── eda/                         # Class distribution and sample frames
 │   ├── resnet50/                    # Task 1 metrics, confusion matrices, Grad-CAM, MC-Dropout
 │   ├── dinov2/                      # Task 2 per-seed metrics and predictions, statistics, figures
-│   ├── simclr/                      # Task 3 metrics, predictions, figures and generated discussion
+│   ├── simclr/                      # Task 3 metrics, predictions, figures and discussion
 │   └── summary/                     # Cross-task tables and figures from notebook 05
 └── requirements.txt
 ```
