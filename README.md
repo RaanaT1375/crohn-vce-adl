@@ -28,7 +28,7 @@ Test set (official fold 5, n = 696). Mean ± SD over 5 seeds where available; mo
 | ResNet-50, SimCLR (Kvasir-Capsule) features, linear probe | 1 | 0.774 | 0.585 | 0.617 |
 | ResNet-50, SimCLR (Kvasir-Capsule) init + fine-tuning | 5 | 0.856 ± 0.005 | 0.734 ± 0.009 | 0.744 ± 0.007 |
 
-- **Fine-tuned DINOv2 is the strongest model.** It is +0.056 macro-F1 above the five-seed ResNet-50 (paired block bootstrap 95% CI +0.033 to +0.088), with the largest per-class gains on Ulcer 3-10 mm, Oedema and Aphthoid Ulcer. The single ResNet-50 Exp A run (0.777) is a favourable draw: five seeds of the same recipe give 0.740 to 0.759.
+- **Fine-tuned DINOv2 is the strongest model.** It is +0.056 macro-F1 above the five-seed ResNet-50 (paired block bootstrap 95% CI +0.033 to +0.088), with the largest per-class gains on Ulcer 3-10 mm, Oedema and Aphthoid Ulcer. The single ResNet-50 Exp A run (0.777) lies above all five re-runs of the same recipe (0.740 to 0.759), so the five-seed mean is the fairer ResNet-50 reference.
 - **Fine-tuning matters more than the pretraining source.** Frozen features of all encoders (DINOv2, ImageNet ResNet-50, SimCLR ResNet-50) reach only 0.61 to 0.63 macro-F1.
 - **SimCLR on Kvasir-Capsule did not help.** Frozen SimCLR features are about as good as ImageNet features overall (much worse on Erythema), and after fine-tuning the two initialisations are indistinguishable (−0.002, CI −0.026 to +0.025). The contrastive task saturated within a few epochs at this small scale.
 - **Uncertainty-based triage.** Referring the ~20% most uncertain frames to a physician raises macro-F1 on the remaining frames to about 0.87 (ResNet-50 Exp C) and 0.90 (DINOv2 fine-tuned). The deferred frames are mostly rare lesions.
