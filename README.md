@@ -2,12 +2,14 @@
 
 Semester project for **Advanced Deep Learning** (ICLS, ZHAW, Autumn 2026).
 
+**Authors:** Spyridon Margomenos, Rana Tabashiri Esfahani, Kai Aebli
+
 We compare three ways of adapting pretrained vision models to classify Crohn's disease lesions in capsule endoscopy frames from the **CrohnIPI** dataset, and evaluate how far their predictions can be trusted using Grad-CAM explanations, MC-Dropout uncertainty and calibration.
 
 | Task | Approach | Notebook |
 |:---:|---|---|
 | 1 | Supervised **ResNet-50** (He et al., 2016; ImageNet), with an ablation over class weighting and dropout | [`02_baseline_resnet50.ipynb`](notebooks/02_baseline_resnet50.ipynb) |
-| 2 | **DINOv2 ViT-S/14** (Oquab et al., 2024): frozen backbone vs. full fine-tuning, calibration and selective prediction | [`03_dinov2_vit.ipynb`](notebooks/03_dinov2_vit.ipynb) |
+| 2 | **DINOv2 ViT-S/14** (Oquab et al., 2024): frozen backbone vs. full fine-tuning, calibration, selective prediction and Grad-CAM | [`03_dinov2_vit.ipynb`](notebooks/03_dinov2_vit.ipynb) |
 | 3 | **SimCLR** (Chen et al., 2020) contrastive pretraining on unlabelled **Kvasir-Capsule** frames, then linear probe and fine-tuning on CrohnIPI | [`04_simclr_kvasir.ipynb`](notebooks/04_simclr_kvasir.ipynb) |
 
 Notebook [`01_eda_and_split.ipynb`](notebooks/01_eda_and_split.ipynb) prepares the data and the shared split, and [`05_summary.ipynb`](notebooks/05_summary.ipynb) compares all tasks from their saved results.
@@ -66,7 +68,7 @@ crohn-vce-adl/
 │   ├── 02_baseline_resnet50.ipynb   # Task 1: ResNet-50 ablation, Grad-CAM, MC-Dropout
 │   ├── 03_dinov2_vit.ipynb          # Task 2: DINOv2 frozen vs fine-tuned, calibration, selective prediction
 │   ├── 04_simclr_kvasir.ipynb       # Task 3: SimCLR on Kvasir-Capsule, linear probe and fine-tuning
-│   └── 05_summary.ipynb             # Comparison of all tasks from saved results (no training)
+│   └── 05_summary.ipynb             # Comparison of all tasks from saved results, Grad-CAM across backbones (no training)
 ├── src/
 │   ├── dataset.py                   # Dataset, transforms, DataLoaders, class weights
 │   ├── evaluate.py                  # Metrics (accuracy, balanced accuracy, macro/weighted F1), confusion matrices
@@ -76,7 +78,7 @@ crohn-vce-adl/
 │   ├── resnet50/                    # Task 1 metrics, confusion matrices, Grad-CAM, MC-Dropout
 │   ├── dinov2/                      # Task 2 per-seed metrics and predictions, statistics, figures
 │   ├── simclr/                      # Task 3 metrics, predictions, figures and discussion
-│   └── summary/                     # Cross-task tables and figures from notebook 05
+│   └── summary/                     # Cross-task tables and figures from notebook 05 (incl. Grad-CAM comparison)
 └── requirements.txt
 ```
 
@@ -92,14 +94,14 @@ Each notebook has an **Open in Colab** badge at the top and can also be run loca
 
 1. **`01_eda_and_split`** downloads CrohnIPI into `data/raw/` and writes the split and the shared `src/` modules. The split is already committed, so this step is only needed to reproduce it.
 2. **`02`, `03` and `04`** can each be run on their own. They download the images if missing, train, and write all outputs to their own folder under `results/`. A GPU is needed (all tasks were last run on an 8 GB laptop GPU). Notebook 04 also downloads the Kvasir-Capsule labelled images (47,238 frames); setting the environment variable `SIMCLR_SMOKE=1` runs a quick pipeline check instead of the full experiment. `RESNET_SMOKE=1` and `DINOV2_SMOKE=1` do the same for notebooks 02 and 03. Finished runs are saved under `checkpoints/` and reloaded on a rerun instead of retrained.
-3. **`05_summary`** only reads `results/` and runs on a CPU in about a minute. Rerun it after any task notebook to refresh the comparison.
+3. **`05_summary`** reads `results/` and runs on a CPU in about a minute. The Grad-CAM comparison (Section 7b) also loads the seed-42 checkpoints of the three fine-tuned models from `checkpoints/`; without them, it shows the saved figure. Rerun it after any task notebook to refresh the comparison.
 
 **Shared code.** All models load data through `src/dataset.py` and are scored with `src/evaluate.py`, so they use the same split, preprocessing and metrics. Raw images (`data/raw/`) and model checkpoints (`*.pth`, `*.ckpt`) are not tracked; all other outputs are committed.
 
 ## Methods at a glance
 
 - **Metrics.** Macro-F1 is the primary metric because of the class imbalance; balanced accuracy, accuracy and weighted F1 are also reported. Model selection uses validation macro-F1 only, and each test evaluation is run once.
-- **Explainability.** Grad-CAM (Selvaraju et al., 2017) on the last convolutional block (ResNet-50, also comparing ImageNet and SimCLR initialisation) and on the last transformer block (DINOv2).
+- **Explainability.** Grad-CAM (Selvaraju et al., 2017) on the last convolutional block (ResNet-50, also comparing ImageNet and SimCLR initialisation) and on the last transformer block (DINOv2). Notebook 05 compares the three fine-tuned backbones (ResNet-50 with ImageNet or SimCLR initialisation, DINOv2) on the same six lesion frames.
 - **Uncertainty and calibration.** MC-Dropout (Gal & Ghahramani, 2016; T = 30) with predictive entropy; ECE and NLL for every fine-tuned model, temperature scaling (Guo et al., 2017) for Tasks 1 and 2, and for DINOv2 a validation-calibrated selective-prediction threshold.
 - **Statistics.** DINOv2 and SimCLR runs use five seeds; notebooks 03 and 05 report seed confidence intervals and paired block-bootstrap intervals over test images.
 
