@@ -224,6 +224,9 @@ __marimo__/
 
 # Project data & model weights
 data/raw/
+checkpoints/
+*.pt
+*.pth
 *.zip
 *.tar.gz
 *.ckpt

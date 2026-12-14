@@ -35,6 +35,7 @@ Test set (official fold 5, n = 696). Mean ± SD over 5 seeds where available; mo
 - **SimCLR on Kvasir-Capsule did not help.** Frozen SimCLR features are about as good as ImageNet features overall (lower on Erythema, but that class has only 21 test frames), and after fine-tuning the two initialisations are indistinguishable (−0.002, CI −0.026 to +0.025). The contrastive task saturated within a few epochs at this small scale.
 - **Uncertainty-based triage.** Referring the ~20% most uncertain frames to a physician raises macro-F1 on the remaining frames to about 0.87 (ResNet-50 Exp C) and 0.90 (DINOv2 fine-tuned). The deferred frames are mostly rare lesions.
 - **Calibration.** The fine-tuned Task 1 and 2 models are over-confident (temperature T = 1.2 to 2.5, DINOv2 most); temperature scaling fitted on validation brings ECE down to 0.03 to 0.05.
+- **Explanations.** Grad-CAM shows almost identical evidence regions for the ImageNet- and SimCLR-initialised ResNet-50; DINOv2's maps only partly overlap with them (qualitative, notebook 05, Section 7b).
 - **Hardest classes.** Erythema and Ulcer 3-10 mm.
 
 Full tables, per-class results, paired statistical tests and limitations are in [`05_summary.ipynb`](notebooks/05_summary.ipynb).
